@@ -1,0 +1,15 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "local_pairs": 6018,
+    "one_exchange_vertex_in_A": 2760,
+    "exchange_vertices_nonadjacent": 1356,
+    "common_prefix_exists": 6018,
+    "common_prefix_q_in_intersection": 8090,
+    "both_exchange_vertices_in_A": 2743,
+    "exchange_vertices_adjacent": 4662,
+    "both_exchange_vertices_in_C": 515
+  },
+  "examples": []
+}

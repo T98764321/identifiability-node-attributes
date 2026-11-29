@@ -1,0 +1,7 @@
+family,parameter,n,n_edges,n_pairs,chordal,dp_status,dp_runtime_s,dp_peak_tracemalloc_bytes,recursive_status,recursive_runtime_s,recursive_peak_tracemalloc_bytes,recursive_peo_count,recursive_prefix_count,support_match_pairs,support_mismatch_pairs,all_pairs_exact_match,speedup_recursive_over_dp,dp_unique_states_sum_over_pairs,dp_transition_candidates_sum_over_pairs,dp_merged_transitions_sum_over_pairs,dp_max_pair_unique_states,dp_max_pair_layer_states,dp_pair_support_vector_count_sum,dp_max_pair_support_size
+split,2,10,17,45,True,ok,0.12128152401419356,185111,ok,2.9411201879847795,64543,241920.0,674081.0,45.0,0.0,True,24.250356448691893,13246,49078,35877,300,70,258,7
+split,3,10,24,45,True,ok,0.07708569802343845,142280,ok,1.4074590409873053,61712,120960.0,331220.0,45.0,0.0,True,18.258367986229526,10236,28803,18612,262,54,456,13
+split,4,10,30,45,True,ok,0.08171365299494937,168388,ok,0.9899256869975943,104792,86400.0,235237.0,45.0,0.0,True,12.114568994471224,13857,32418,18606,411,127,759,21
+split,2,14,25,91,True,ok,5.297777754982235,1629968,capped:PEO count reached 2000000,28.85453364800196,88411,,,,,,,377336,2245062,1867817,4156,924,504,7
+split,3,14,36,91,True,ok,2.6294654259982053,868296,capped:PEO count reached 2000000,28.318566271977033,86515,,,,,,,198104,1049761,851748,2242,462,850,13
+split,4,14,46,91,True,ok,1.500657300988678,541124,capped:PEO count reached 2000000,28.416295742004877,157619,,,,,,,121571,533202,411722,1551,252,1365,21

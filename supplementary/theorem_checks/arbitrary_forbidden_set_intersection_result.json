@@ -1,0 +1,85 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "target_pairs": 1606,
+    "forbidden_sets": 6566,
+    "overlapping_forbidden_set_pairs": 23625,
+    "intersection_equalities": 23625,
+    "singleton_factorization_checks": 6566,
+    "singleton_factorization_equalities": 6566,
+    "canonical_A_prefix_checks": 2171,
+    "canonical_A_prefix_exists": 2171,
+    "all_q_prefixes_contain_forced_A": 2171,
+    "Aq_sets_tested": 2171,
+    "Aq_clique_sets": 1728,
+    "M_formula_checks": 2171,
+    "M_formula_equalities": 2171,
+    "Aq_direction_target_checks": 1606,
+    "Aq_constant_targets": 1606,
+    "q_domain_size_1": 1074,
+    "M_nondecreasing_targets": 1606,
+    "M_nonincreasing_targets": 1606,
+    "M_superlevel_checks": 3285,
+    "M_interval_superlevel_sets": 3285,
+    "Aq_nonclique_sets": 443,
+    "Aq_pair_checks": 598,
+    "Aq_nested_pairs": 598,
+    "q_domain_size_2": 499,
+    "multi_q_targets": 532,
+    "Aq_constant_multi_q_targets": 532,
+    "M_constant_multi_q_targets": 532,
+    "q_domain_size_3": 33
+  },
+  "first_failures": {
+    "intersection": null,
+    "singleton_factorization": null,
+    "M_formula": null,
+    "M_quasiconcavity": null,
+    "Aq_clique": {
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "u": 0,
+      "v": 3,
+      "A": [
+        1,
+        4
+      ],
+      "B": [
+        2
+      ],
+      "C": [],
+      "q": 0,
+      "A_q": [
+        1,
+        4
+      ],
+      "nonedges_in_Aq": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "canonical_A_prefix": null,
+    "Aq_nesting": null,
+    "Aq_direction": null
+  }
+}

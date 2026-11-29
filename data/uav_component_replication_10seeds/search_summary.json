@@ -1,0 +1,49 @@
+{
+  "config": "configs/phase_gap_terminal_mild_heterogeneous.yaml",
+  "seed_start": 20261220,
+  "seed_count_requested": 10,
+  "scanned_topologies": 900,
+  "nontrivial_mecs_exactly_analyzed": 900,
+  "qualifying_topologies": 0,
+  "exact_system_results": 1800,
+  "category_counts": {
+    "A": {
+      "partition_stable_all_nodes_stable": 0,
+      "partition_stable_some_nodes_unstable": 0,
+      "partition_unstable_all_nodes_stable": 0,
+      "partition_unstable_some_nodes_unstable": 900
+    },
+    "B": {
+      "partition_stable_all_nodes_stable": 0,
+      "partition_stable_some_nodes_unstable": 0,
+      "partition_unstable_all_nodes_stable": 0,
+      "partition_unstable_some_nodes_unstable": 900
+    }
+  },
+  "pair_stability_summary": {
+    "A": {
+      "topology_count": 900,
+      "mean_unstable_pair_ratio": 0.6180176366843033,
+      "median_unstable_pair_ratio": 0.6,
+      "q25_unstable_pair_ratio": 0.6,
+      "q75_unstable_pair_ratio": 0.6126984126984127,
+      "min_unstable_pair_ratio": 0.6,
+      "max_unstable_pair_ratio": 0.7507936507936508,
+      "mean_stable_pair_count": 240.64888888888888,
+      "mean_unstable_pair_count": 389.3511111111111
+    },
+    "B": {
+      "topology_count": 900,
+      "mean_unstable_pair_ratio": 0.6152768959435626,
+      "median_unstable_pair_ratio": 0.6,
+      "q25_unstable_pair_ratio": 0.6,
+      "q75_unstable_pair_ratio": 0.6126984126984127,
+      "min_unstable_pair_ratio": 0.6,
+      "max_unstable_pair_ratio": 0.7285714285714285,
+      "mean_stable_pair_count": 242.37555555555556,
+      "mean_unstable_pair_count": 387.62444444444446
+    }
+  },
+  "elapsed_seconds": 27.57,
+  "output_directory": "/home/tianzhang/UAVsRecognizability/data/uav_component_replication_10seeds"
+}

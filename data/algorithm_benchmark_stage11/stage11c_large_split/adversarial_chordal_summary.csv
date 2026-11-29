@@ -1,0 +1,10 @@
+family,parameter,n,n_edges,n_pairs,chordal,dp_status,dp_runtime_s,dp_peak_tracemalloc_bytes,recursive_status,recursive_runtime_s,recursive_peak_tracemalloc_bytes,recursive_peo_count,recursive_prefix_count,support_match_pairs,support_mismatch_pairs,all_pairs_exact_match,speedup_recursive_over_dp,dp_unique_states_sum_over_pairs,dp_transition_candidates_sum_over_pairs,dp_merged_transitions_sum_over_pairs,dp_max_pair_unique_states,dp_max_pair_layer_states,dp_pair_support_vector_count_sum,dp_max_pair_support_size
+split,2,16,29,120,True,ok,12.6860078870086,,capped:PEO count reached 2000000,19.114332066994393,,,,,,,,1972873.0,13775656.0,11802903.0,16452.0,3432.0,657.0,7.0
+split,3,16,42,120,True,ok,7.074640150996856,,capped:PEO count reached 2000000,19.18540356500307,,,,,,,,1000248.0,6427080.0,5426952.0,8416.0,1716.0,1089.0,13.0
+split,4,16,54,120,True,ok,4.124002893018769,,capped:PEO count reached 2000000,19.415967762994114,,,,,,,,532812.0,3049944.0,2517252.0,4713.0,924.0,1722.0,21.0
+split,2,18,33,153,True,ok,79.06421886300086,,capped:PEO count reached 2000000,23.300408173992764,,,,,,,,10036594.0,80234918.0,70198477.0,65612.0,12870.0,830.0,7.0
+split,3,18,48,153,True,ok,43.408261007018154,,capped:PEO count reached 2000000,23.702715488005197,,,,,,,,5037636.0,37654815.0,32617332.0,33022.0,6435.0,1356.0,13.0
+split,4,18,62,153,True,ok,24.788037346996134,,capped:PEO count reached 2000000,24.020709426986286,,,,,,,,2564229.0,17690994.0,15126918.0,17091.0,3432.0,2115.0,21.0
+split,2,20,37,190,True,timeout,300.0000239959918,,capped:PEO count reached 2000000,27.963445938017685,,,,,,,,,,,,,,
+split,3,20,54,190,True,ok,267.0101333630155,,capped:PEO count reached 2000000,28.06053667498054,,,,,,,,24936356.0,211755118.0,186818952.0,131356.0,24310.0,1651.0,13.0
+split,4,20,70,190,True,ok,145.14985043901834,,capped:PEO count reached 2000000,28.414724786998704,,,,,,,,12529142.0,99811848.0,87282896.0,66333.0,12870.0,2544.0,21.0

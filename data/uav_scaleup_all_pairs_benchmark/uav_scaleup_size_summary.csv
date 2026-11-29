@@ -1,0 +1,5 @@
+component_nodes,n_components,recursive_complete_rate,median_recursive_prefix_nodes,median_recursive_peos,median_recursive_runtime_s,median_dp_pair_runtime_s,median_dp_pair_states,max_dp_pair_states,median_dp_peak_python_bytes,support_match_rate
+13,10,1.0,12287.0,4096.0,0.05596703797345981,0.00047059702046681195,94.0,94,24384.0,1.0
+17,10,1.0,196607.0,65536.0,1.2114644805260468,0.0008941154956119135,156.0,156,32000.0,1.0
+19,10,0.0,1000001.0,,7.160495140007697,0.00325242051621899,409.0,409,74008.0,
+25,10,0.0,1000001.0,,10.750527935480932,0.007935892994282767,840.0,840,161468.0,

@@ -1,0 +1,4 @@
+family,parameter,n,n_instances,dp_completed,recursive_completed,exact_match_instances,dp_runtime_median_s,recursive_runtime_median_s,speedup_median,dp_unique_states_median,dp_transitions_median,recursive_peos_median,recursive_prefixes_median
+star,,16,1,1,0,0,24.272014140995452,17.11319605499739,,3934320.0,29494920.0,,
+star,,18,1,1,0,0,150.97616288499557,22.986699261004105,,20057076.0,170464491.0,,
+star,,20,1,0,0,0,300.0000487329962,26.872144797001965,,,,,

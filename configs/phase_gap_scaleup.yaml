@@ -1,0 +1,21 @@
+# Scale-up experiment: restore the original depth-chain generator.
+# Deliberately omit n_relay_per_coord to disable fixed-size mode.
+
+n_coord: [4, 6]
+branching: [1, 2, 3]
+depth: [6, 8]
+backup: [false]
+p_backup: 0.3
+term_conc: [3]
+
+n_term: 8
+
+# Generate batches as before; screen 10 topologies per parameter point.
+n_per_point: 200
+topology_limit: 10
+seed: 20261129
+
+# Exact analysis only; no MCMC in this stage.
+mcmc_seed: 20261130
+K_mec: 50000
+mcmc_burn_in: 10000

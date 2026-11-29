@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Development backups
+*.bak
+*.before_*
+*.pre_instrumented*
+
+# Large raw replication records (distributed separately)
+data/uav_component_replication_10seeds/all_topology_identifiability.csv
+data/uav_component_replication_10seeds/all_topology_identifiability.jsonl
+
+# MCMC raw traces (archive or distribute separately)
+data/phase_gap/ess_audit_chain1/traces/
+data/phase_gap/ess_audit_chain2/traces/

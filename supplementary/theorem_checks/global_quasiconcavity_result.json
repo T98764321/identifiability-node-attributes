@@ -1,0 +1,13 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "target_pairs": 1606,
+    "reachable_prefix_states": 10447,
+    "admissible_prefix_sets": 8451,
+    "q_values_tested": 2171,
+    "superlevel_sets_tested": 3285,
+    "interval_superlevel_sets": 3285
+  },
+  "first_counterexample": null
+}

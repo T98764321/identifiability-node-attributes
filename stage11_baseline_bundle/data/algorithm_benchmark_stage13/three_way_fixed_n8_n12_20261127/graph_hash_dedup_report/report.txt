@@ -1,0 +1,10 @@
+STAGE13 GRAPH-HASH DEDUPLICATION REPORT
+stage13_instances=24
+stage11_canonical_instances=32
+stage12_full_support_instances=28
+stage12_dp_oracle_merged_instances=8
+
+stage13_vs_stage11_canonical_32: key_overlap=24/24 missing_from_comparator=0
+stage13_vs_stage12_full_support_audit: key_overlap=24/24 missing_from_comparator=0
+stage13_vs_stage12_dp_oracle_merged: key_overlap=5/24 missing_from_comparator=19
+  missing: fixed:clique_chain:n10:p1, fixed:clique_chain:n10:p2, fixed:clique_chain:n10:p3, fixed:clique_chain:n12:p1, fixed:clique_chain:n12:p2, fixed:clique_chain:n12:p3, fixed:clique_chain:n8:p1, fixed:clique_chain:n8:p2, fixed:clique_chain:n8:p3, fixed:complete:n12:pNone, fixed:complete:n8:pNone, fixed:split:n10:p2, fixed:split:n10:p3, fixed:split:n10:p4, fixed:split:n8:p2, fixed:split:n8:p3, fixed:split:n8:p4, fixed:star:n10:pNone, fixed:star:n8:pNone

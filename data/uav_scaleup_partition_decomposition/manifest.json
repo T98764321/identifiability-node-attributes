@@ -1,0 +1,77 @@
+{
+  "experiment": "exact MEC pairwise co-membership instability decomposition on enlarged UAV topologies",
+  "config": "configs/phase_gap_scaleup.yaml",
+  "selected_topology_ids_per_parameter_cell": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "parameter_cells": [
+    [
+      4,
+      2,
+      6
+    ],
+    [
+      4,
+      2,
+      8
+    ],
+    [
+      4,
+      3,
+      6
+    ],
+    [
+      4,
+      3,
+      8
+    ],
+    [
+      6,
+      2,
+      6
+    ],
+    [
+      6,
+      2,
+      8
+    ],
+    [
+      6,
+      3,
+      6
+    ],
+    [
+      6,
+      3,
+      8
+    ]
+  ],
+  "topology_analyses": 40,
+  "expected_max_component_sizes": [
+    13,
+    17,
+    19,
+    25
+  ],
+  "systems": [
+    "A",
+    "B"
+  ],
+  "instability_definition": "same-block support contains both True and False",
+  "within_definition": "two nodes belong to the same undirected chain component",
+  "cross_definition": "two nodes belong to different undirected chain components",
+  "exact_method": "CPDAG MEC exact support; joint direction DP within components and exact Cartesian factorization across components",
+  "all_generating_dags_in_exact_support": true,
+  "elapsed_seconds": 64.82468962669373,
+  "outputs": [
+    "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_topologies.csv",
+    "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_decomposition_by_topology.csv",
+    "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_decomposition_by_size.csv",
+    "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_unstable_pairs.csv"
+  ],
+  "size_stratification": "within pairs by their actual chain-component size; cross pairs by the topology maximum chain-component size"
+}

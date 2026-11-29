@@ -1,0 +1,482 @@
+{
+  "A_partition_only": {
+    "system": "A",
+    "cpdag_index": 2,
+    "directed_edges": [],
+    "undirected_edges": [
+      [
+        3,
+        4
+      ]
+    ],
+    "extension_count": 2,
+    "number_of_distinct_labeled_vectors": 2,
+    "number_of_distinct_unlabeled_partitions": 1,
+    "all_nodes_individually_unstable": false,
+    "node_role_supports": {
+      "0": [
+        "RELAY"
+      ],
+      "1": [
+        "RELAY"
+      ],
+      "2": [
+        "RELAY"
+      ],
+      "3": [
+        "COORD",
+        "TERM"
+      ],
+      "4": [
+        "COORD",
+        "TERM"
+      ]
+    },
+    "labeled_vectors": [
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "RELAY",
+          "COORD",
+          "TERM"
+        ],
+        "witness_dag": [
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "COORD"
+        ],
+        "witness_dag": [
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ],
+    "unlabeled_partitions": [
+      {
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "witness_dag": [
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "B_partition_only": {
+    "system": "B",
+    "cpdag_index": 2,
+    "directed_edges": [],
+    "undirected_edges": [
+      [
+        3,
+        4
+      ]
+    ],
+    "extension_count": 2,
+    "number_of_distinct_labeled_vectors": 2,
+    "number_of_distinct_unlabeled_partitions": 1,
+    "all_nodes_individually_unstable": false,
+    "node_role_supports": {
+      "0": [
+        "RELAY"
+      ],
+      "1": [
+        "RELAY"
+      ],
+      "2": [
+        "RELAY"
+      ],
+      "3": [
+        "COORD",
+        "TERM"
+      ],
+      "4": [
+        "COORD",
+        "TERM"
+      ]
+    },
+    "labeled_vectors": [
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "RELAY",
+          "COORD",
+          "TERM"
+        ],
+        "witness_dag": [
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "COORD"
+        ],
+        "witness_dag": [
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ],
+    "unlabeled_partitions": [
+      {
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "witness_dag": [
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "A_all_nodes_unstable": null,
+  "B_all_nodes_unstable": null,
+  "A_partition_unstable": {
+    "system": "A",
+    "cpdag_index": 5,
+    "directed_edges": [],
+    "undirected_edges": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "extension_count": 3,
+    "number_of_distinct_labeled_vectors": 3,
+    "number_of_distinct_unlabeled_partitions": 2,
+    "all_nodes_individually_unstable": false,
+    "node_role_supports": {
+      "0": [
+        "RELAY"
+      ],
+      "1": [
+        "RELAY"
+      ],
+      "2": [
+        "COORD",
+        "TERM"
+      ],
+      "3": [
+        "COORD",
+        "TERM"
+      ],
+      "4": [
+        "COORD",
+        "RELAY"
+      ]
+    },
+    "labeled_vectors": [
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "COORD",
+          "TERM",
+          "RELAY"
+        ],
+        "witness_dag": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "COORD",
+          "RELAY"
+        ],
+        "witness_dag": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "TERM",
+          "COORD"
+        ],
+        "witness_dag": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ],
+    "unlabeled_partitions": [
+      {
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "witness_dag": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "groups": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "witness_dag": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "B_partition_unstable": {
+    "system": "B",
+    "cpdag_index": 5,
+    "directed_edges": [],
+    "undirected_edges": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "extension_count": 3,
+    "number_of_distinct_labeled_vectors": 3,
+    "number_of_distinct_unlabeled_partitions": 2,
+    "all_nodes_individually_unstable": false,
+    "node_role_supports": {
+      "0": [
+        "RELAY"
+      ],
+      "1": [
+        "RELAY"
+      ],
+      "2": [
+        "COORD",
+        "TERM"
+      ],
+      "3": [
+        "COORD",
+        "TERM"
+      ],
+      "4": [
+        "COORD",
+        "RELAY"
+      ]
+    },
+    "labeled_vectors": [
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "COORD",
+          "TERM",
+          "RELAY"
+        ],
+        "witness_dag": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "COORD",
+          "RELAY"
+        ],
+        "witness_dag": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "roles": [
+          "RELAY",
+          "RELAY",
+          "TERM",
+          "TERM",
+          "COORD"
+        ],
+        "witness_dag": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ],
+    "unlabeled_partitions": [
+      {
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "witness_dag": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "groups": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "witness_dag": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ]
+  }
+}

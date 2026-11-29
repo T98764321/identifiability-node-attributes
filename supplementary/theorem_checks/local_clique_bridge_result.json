@@ -1,0 +1,12 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "target_pairs": 1606,
+    "reachable_prefix_states": 10447,
+    "admissible_prefix_sets": 8451,
+    "local_clique_pairs": 6018,
+    "local_bridge_intersections": 6018
+  },
+  "first_counterexample": null
+}

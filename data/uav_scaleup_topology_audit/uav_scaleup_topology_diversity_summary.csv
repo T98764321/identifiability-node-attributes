@@ -1,0 +1,9 @@
+n_coord,branching,depth,component_nodes,n_selected,distinct_labeled_dags,distinct_labeled_cpdags,distinct_labeled_components,component_isomorphism_classes,role_preserving_dag_isomorphism_classes,role_preserving_cpdag_isomorphism_classes,all_components_are_trees,component_max_degree_values,component_degree_sequences
+4,2,6,13,5,5,5,1,1,5,5,True,[2],"[[1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]"
+4,2,8,17,5,5,5,1,1,5,5,True,[2],"[[1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]"
+4,3,6,19,5,5,5,1,1,5,5,True,[3],"[[1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]]"
+4,3,8,25,5,5,5,1,1,5,5,True,[3],"[[1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]]"
+6,2,6,13,5,5,5,1,1,5,5,True,[2],"[[1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]"
+6,2,8,17,5,5,5,1,1,5,5,True,[2],"[[1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]"
+6,3,6,19,5,5,5,1,1,5,5,True,[3],"[[1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]]"
+6,3,8,25,5,5,5,1,1,5,5,True,[3],"[[1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]]"

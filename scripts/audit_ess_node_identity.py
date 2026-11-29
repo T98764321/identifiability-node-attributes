@@ -1,0 +1,154 @@
+from pathlib import Path
+import numpy as np
+import pandas as pd
+
+ROOT = Path("data/phase_gap")
+
+all_node_results = []
+
+print("=" * 72)
+print("1. NODE PARQUET SCHEMA")
+print("=" * 72)
+
+for chain in ("chain1", "chain2"):
+    nodes = pd.read_parquet(
+        ROOT / f"ess_audit_{chain}" / "nodes.parquet"
+    )
+    print(f"\n{chain}:")
+    print(nodes.columns.tolist())
+
+    candidates = [
+        c for c in nodes.columns
+        if any(s in c.lower() for s in (
+            "role", "type", "class", "node_id", "node"
+        ))
+    ]
+    print("Relevant columns:", candidates)
+
+print("\n" + "=" * 72)
+print("2. CONSTANT NODE IDENTITIES")
+print("=" * 72)
+
+for chain in ("chain1", "chain2"):
+    nodes = pd.read_parquet(
+        ROOT / f"ess_audit_{chain}" / "nodes.parquet"
+    )
+    ess_nodes = pd.read_csv(
+        ROOT / "ess_recomputed" / "node_ess.csv"
+    )
+    ess_nodes = ess_nodes[ess_nodes["chain"] == chain]
+
+    # Identify the node key in the parquet.
+    node_col = next(
+        (c for c in ("node_id", "node", "v") if c in nodes.columns),
+        None,
+    )
+    if node_col is None:
+        raise RuntimeError("Cannot identify node ID column")
+
+    merged = ess_nodes.merge(
+        nodes,
+        left_on=["branching", "topology_id", "node_id"],
+        right_on=["branching", "topology_id", node_col],
+        how="left",
+        validate="one_to_one",
+        suffixes=("_ess", "_parquet"),
+    )
+
+    if merged.isna().all(axis=1).any():
+        raise RuntimeError("Node ESS rows failed to match node parquet")
+
+    constant = merged[merged["constant_trace"]].copy()
+
+    print(f"\n{chain}:")
+    print("constant node rows:", len(constant))
+    print("constant node IDs by branching:")
+
+    for branching, group in constant.groupby("branching"):
+        ids = sorted(group["node_id"].unique().tolist())
+        print(f"  branching={branching}: {ids}")
+
+    role_cols = [
+        c for c in constant.columns
+        if "role" in c.lower()
+    ]
+
+    print("Role-related columns:", role_cols)
+
+    for col in role_cols:
+        print(f"\n{col} among constant nodes:")
+        print(constant[col].value_counts(dropna=False).to_string())
+
+    all_node_results.append(merged)
+
+print("\n" + "=" * 72)
+print("3. TRACE LINEAR-IDENTITY AUDIT")
+print("=" * 72)
+
+for chain in ("chain1", "chain2"):
+    trace_dir = ROOT / f"ess_audit_{chain}" / "traces"
+
+    max_decomp_error = 0.0
+    max_gap_coord_error = 0.0
+    max_gap_relay_error = 0.0
+    max_coord_relay_relation_error = 0.0
+
+    exact_decomp = 0
+    exact_gap_coord = 0
+    exact_gap_relay = 0
+    count = 0
+
+    for path in sorted(trace_dir.glob("*.npz")):
+        with np.load(path, allow_pickle=False) as z:
+            gap = z["mismatches"].astype(float)
+            coord = z["role_mismatches_coord"].astype(float)
+            relay = z["role_mismatches_relay"].astype(float)
+            term = z["role_mismatches_term"].astype(float)
+
+            nc = int(z["n_coord_orig"])
+            nr = int(z["n_relay_orig"])
+            nt = int(z["n_term_orig"])
+            n = nc + nr + nt
+
+            reconstructed = (
+                nc * coord + nr * relay + nt * term
+            ) / n
+
+            e1 = float(np.max(np.abs(gap - reconstructed)))
+            e2 = float(np.max(np.abs(gap - (nc / n) * coord)))
+            e3 = float(np.max(np.abs(gap - (nr / n) * relay)))
+
+            # If coord and relay traces are affine-related,
+            # this residual should be zero.
+            e4 = float(np.max(np.abs(
+                coord - (nr / nc) * relay
+            ))) if nc > 0 else np.nan
+
+            max_decomp_error = max(max_decomp_error, e1)
+            max_gap_coord_error = max(max_gap_coord_error, e2)
+            max_gap_relay_error = max(max_gap_relay_error, e3)
+            max_coord_relay_relation_error = max(
+                max_coord_relay_relation_error, e4
+            )
+
+            exact_decomp += int(np.allclose(gap, reconstructed, atol=1e-12))
+            exact_gap_coord += int(np.allclose(
+                gap, (nc / n) * coord, atol=1e-12
+            ))
+            exact_gap_relay += int(np.allclose(
+                gap, (nr / n) * relay, atol=1e-12
+            ))
+            count += 1
+
+    print(f"\n{chain}:")
+    print("topologies:", count)
+    print("max decomposition error:", max_decomp_error)
+    print("max gap-coordinate relation error:", max_gap_coord_error)
+    print("max gap-relay relation error:", max_gap_relay_error)
+    print("max coordinate-relay relation error:",
+          max_coord_relay_relation_error)
+    print("exact weighted decomposition:", exact_decomp, "/", count)
+    print("gap proportional to coord:", exact_gap_coord, "/", count)
+    print("gap proportional to relay:", exact_gap_relay, "/", count)
+
+print("\nESS NODE IDENTITY AUDIT COMPLETE")

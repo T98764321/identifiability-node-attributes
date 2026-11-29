@@ -1,0 +1,7 @@
+family,parameter,n,n_edges,n_pairs,chordal,dp_status,dp_runtime_s,dp_peak_tracemalloc_bytes,recursive_status,recursive_runtime_s,recursive_peak_tracemalloc_bytes,recursive_peo_count,recursive_prefix_count,support_match_pairs,support_mismatch_pairs,all_pairs_exact_match,speedup_recursive_over_dp,dp_unique_states_sum_over_pairs,dp_transition_candidates_sum_over_pairs,dp_merged_transitions_sum_over_pairs,dp_max_pair_unique_states,dp_max_pair_layer_states,dp_pair_support_vector_count_sum,dp_max_pair_support_size
+clique_chain,1,10,9,45,True,ok,0.012779204989783466,53383,ok,0.007801575004123151,45671,512,1535,45,0,True,0.6104898552265373,2610,4500,1935,58,10,135,3
+clique_chain,2,10,17,45,True,ok,0.01652990499860607,75396,ok,0.009440308989724144,60416,768,2175,45,0,True,0.5711048545360802,3398,5884,2531,78,18,259,7
+clique_chain,3,10,24,45,True,ok,0.02755264300503768,95200,ok,0.016621266026049852,58960,1536,4223,45,0,True,0.6032548682538676,5810,10884,5119,146,42,459,13
+clique_chain,1,14,13,91,True,ok,0.05346670199651271,58600,ok,0.12370745599037036,52112,8192,24575,91,0,True,2.313728944763397,9828,17836,8099,108,14,273,3
+clique_chain,2,14,25,91,True,ok,0.06592745397938415,107232,ok,0.1791796930192504,98504,12288,34815,91,0,True,2.7178312251415138,11800,21760,10051,132,25,505,7
+clique_chain,3,14,36,91,True,ok,0.09892627000226639,156380,ok,0.42815298901405185,111528,24576,67583,91,0,True,4.32800093447618,17882,35812,18021,212,54,853,13

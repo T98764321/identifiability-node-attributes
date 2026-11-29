@@ -1,0 +1,25 @@
+{
+  "experiment": "exhaustive connected labeled chordal graphs; exact target-pair PEO DP",
+  "min_n": 3,
+  "max_n": 6,
+  "graph_counts_by_n": {
+    "3": 4,
+    "4": 35,
+    "5": 541,
+    "6": 13302
+  },
+  "pair_count": 205162,
+  "row_record_count": 596839,
+  "counterexample_categories": 8,
+  "elapsed_seconds": 14.374,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "algorithm": "DP states (remaining vertex mask, target-u outward count, target-v outward count); simplicial elimination transitions",
+  "orientation_convention": "outward count equals number of target neighbors eliminated earlier",
+  "outputs": [
+    "instance_pair_summary.csv",
+    "row_level_statistics.csv",
+    "minimal_counterexamples.csv",
+    "aggregate_counts.csv"
+  ]
+}

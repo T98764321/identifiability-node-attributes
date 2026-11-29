@@ -1,0 +1,30 @@
+n_coord:
+- 4
+branching:
+- 1
+- 2
+- 3
+depth:
+- 3
+backup:
+- false
+p_backup: 0.3
+term_conc:
+- 3
+n_term: 8
+n_relay_per_coord: 6
+n_per_point: 200
+topology_limit: 30
+seed: 20261129
+mcmc_seed: 20261130
+K_mec: 50000
+mcmc_burn_in: 10000
+terminal_degree_sequence:
+- 2
+- 2
+- 2
+- 3
+- 3
+- 4
+- 4
+- 4

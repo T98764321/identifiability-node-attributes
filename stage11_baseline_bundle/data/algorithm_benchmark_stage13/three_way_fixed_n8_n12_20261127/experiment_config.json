@@ -1,0 +1,13 @@
+{
+  "sizes": "8,10,12",
+  "families": "complete,star,split,clique_chain",
+  "split_cores": "2,3,4",
+  "widths": "1,2,3",
+  "max_peos": 2000000,
+  "dp_timeout": 300.0,
+  "peo_timeout": 180.0,
+  "repeats": 3,
+  "checkpoint_every": 5,
+  "outdir": "data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127",
+  "rerun_existing": false
+}

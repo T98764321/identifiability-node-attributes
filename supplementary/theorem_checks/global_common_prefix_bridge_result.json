@@ -1,0 +1,12 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "overlapping_projection_pairs": 6316,
+    "adjacent_exchange_pairs": 6018,
+    "common_prefix_exists": 6316,
+    "exact_intersection_equality": 6316,
+    "nonadjacent_exchange_pairs": 298
+  },
+  "first_failures": []
+}

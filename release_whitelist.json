@@ -1,0 +1,1170 @@
+{
+  "paper": "Identifiability of Node Attributes and Unlabeled Functional Partitions",
+  "status": "provisional_whitelist_no_files_moved",
+  "direct_include": [
+    {
+      "path": "RELEASE_MANIFEST.md",
+      "bytes": 7143
+    },
+    {
+      "path": "audit_identifiability_preprocess_all_mecs.py",
+      "bytes": 7910
+    },
+    {
+      "path": "audit_meek_exact_5nodes.py",
+      "bytes": 4070
+    },
+    {
+      "path": "configs/phase_gap_longchain.yaml",
+      "bytes": 321
+    },
+    {
+      "path": "configs/phase_gap_longchain_rep2.yaml",
+      "bytes": 227
+    },
+    {
+      "path": "configs/phase_gap_longchain_rep2_systemB.yaml",
+      "bytes": 294
+    },
+    {
+      "path": "configs/phase_gap_longchain_systemB.yaml",
+      "bytes": 388
+    },
+    {
+      "path": "configs/phase_gap_scaleup.yaml",
+      "bytes": 465
+    },
+    {
+      "path": "configs/phase_gap_terminal_mild_heterogeneous.yaml",
+      "bytes": 285
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_component_benchmark.csv",
+      "bytes": 75446
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_pair_support_benchmark.csv",
+      "bytes": 817018
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/adversarial_chordal_timing/adversarial_chordal_grouped_summary.csv",
+      "bytes": 3534
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/adversarial_chordal_timing/adversarial_chordal_pair_checks.csv",
+      "bytes": 29514
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/adversarial_chordal_timing/adversarial_chordal_summary.csv",
+      "bytes": 5282
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_baseline/chandran_dp_grouped_summary.csv",
+      "bytes": 2268
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_baseline/chandran_dp_pair_checks.csv",
+      "bytes": 22094
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_baseline/chandran_dp_summary.csv",
+      "bytes": 3655
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_random_ktree_rerun_20261127/random_ktree_chandran_grouped.csv",
+      "bytes": 964
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_random_ktree_rerun_20261127/random_ktree_chandran_pair_checks.csv",
+      "bytes": 46352
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/chandran_random_ktree_rerun_20261127/random_ktree_chandran_summary.csv",
+      "bytes": 5365
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/constraint_orientation_rerun_20261127/constraint_enum_pair_checks.csv",
+      "bytes": 14008
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/constraint_orientation_rerun_20261127/constraint_enum_summary.csv",
+      "bytes": 1824
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/random_ktree/random_ktree_corrected_summary.csv",
+      "bytes": 2280
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/random_ktree/random_ktree_grouped_summary.csv",
+      "bytes": 2097
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/random_ktree/random_ktree_pair_checks.csv",
+      "bytes": 138700
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/random_ktree/random_ktree_summary.csv",
+      "bytes": 20275
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_clique_chain/adversarial_chordal_grouped_summary.csv",
+      "bytes": 1302
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_clique_chain/adversarial_chordal_pair_checks.csv",
+      "bytes": 44671
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_clique_chain/adversarial_chordal_summary.csv",
+      "bytes": 1887
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_split/adversarial_chordal_grouped_summary.csv",
+      "bytes": 944
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_split/adversarial_chordal_summary.csv",
+      "bytes": 1931
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_star/adversarial_chordal_grouped_summary.csv",
+      "bytes": 460
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_large_star/adversarial_chordal_summary.csv",
+      "bytes": 952
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_clique_chain/adversarial_chordal_grouped_summary.csv",
+      "bytes": 929
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_clique_chain/adversarial_chordal_pair_checks.csv",
+      "bytes": 13000
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_clique_chain/adversarial_chordal_summary.csv",
+      "bytes": 1451
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_split/adversarial_chordal_grouped_summary.csv",
+      "bytes": 816
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_split/adversarial_chordal_pair_checks.csv",
+      "bytes": 3424
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_split/adversarial_chordal_summary.csv",
+      "bytes": 1461
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_star/adversarial_chordal_grouped_summary.csv",
+      "bytes": 429
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_star/adversarial_chordal_pair_checks.csv",
+      "bytes": 1066
+    },
+    {
+      "path": "data/algorithm_benchmark_stage11/stage11c_memory_star/adversarial_chordal_summary.csv",
+      "bytes": 825
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/all_chains_node_alignment.csv",
+      "bytes": 1868877
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/chain1_node_alignment.csv",
+      "bytes": 937914
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/node_alignment_summary.csv",
+      "bytes": 1230
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/rep2_node_alignment.csv",
+      "bytes": 931620
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/two_chain_comparison_summary.csv",
+      "bytes": 721
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/two_chain_gap_summary.csv",
+      "bytes": 680
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/two_chain_node_comparison.csv",
+      "bytes": 2051493
+    },
+    {
+      "path": "data/exact_identifiability/mcmc_exact_alignment/two_chain_topology_gap_comparison.csv",
+      "bytes": 41963
+    },
+    {
+      "path": "data/exact_identifiability/uav_exact_identifiability_nodes.csv",
+      "bytes": 281767
+    },
+    {
+      "path": "data/exact_identifiability/uav_exact_identifiability_summary.csv",
+      "bytes": 682
+    },
+    {
+      "path": "data/exact_identifiability/uav_exact_identifiability_topologies.csv",
+      "bytes": 15131
+    },
+    {
+      "path": "data/joint_support_structure_experiment/aggregate_counts.csv",
+      "bytes": 875
+    },
+    {
+      "path": "data/joint_support_structure_experiment/manifest.json",
+      "bytes": 846
+    },
+    {
+      "path": "data/joint_support_structure_experiment/minimal_counterexamples.csv",
+      "bytes": 1737
+    },
+    {
+      "path": "data/joint_support_structure_experiment/nonadjacent_monotonicity_exceptions.csv",
+      "bytes": 190714
+    },
+    {
+      "path": "data/phase_gap/ess_recomputed/ess_summary.csv",
+      "bytes": 3991
+    },
+    {
+      "path": "data/phase_gap/ess_recomputed/node_ess.csv",
+      "bytes": 449346
+    },
+    {
+      "path": "data/phase_gap/ess_recomputed/topology_ess.csv",
+      "bytes": 83824
+    },
+    {
+      "path": "data/phase_gap/figs/gap_vs_eta.png",
+      "bytes": 117777
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_chain1_detail.parquet",
+      "bytes": 20658
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_chain1_nodes.parquet",
+      "bytes": 333546
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_chain1_summary.parquet",
+      "bytes": 15715
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_combined_topology_detail.csv",
+      "bytes": 26366
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_final_summary.csv",
+      "bytes": 2776
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_rep2_detail.parquet",
+      "bytes": 20658
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_rep2_nodes.parquet",
+      "bytes": 329765
+    },
+    {
+      "path": "data/phase_gap/mcmc_longchain_rep2_summary.parquet",
+      "bytes": 15715
+    },
+    {
+      "path": "data/phase_gap/mechanism_chain_paired.csv",
+      "bytes": 15380
+    },
+    {
+      "path": "data/phase_gap/mechanism_chain_summary.csv",
+      "bytes": 4824
+    },
+    {
+      "path": "data/phase_gap/mechanism_exact_branching_check.csv",
+      "bytes": 1721
+    },
+    {
+      "path": "data/phase_gap/mechanism_exact_group_check.csv",
+      "bytes": 4309
+    },
+    {
+      "path": "data/phase_gap/mechanism_exact_node_check.csv",
+      "bytes": 1131312
+    },
+    {
+      "path": "data/phase_gap/mechanism_topology_summary.csv",
+      "bytes": 103023
+    },
+    {
+      "path": "data/phase_gap/splitmerge_branching_summary.csv",
+      "bytes": 7684
+    },
+    {
+      "path": "data/phase_gap/splitmerge_significance_21tests.csv",
+      "bytes": 3610
+    },
+    {
+      "path": "data/phase_gap/splitmerge_topology_paired_90.csv",
+      "bytes": 35130
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_chain1_detail.parquet",
+      "bytes": 62008
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_chain1_nodes.parquet",
+      "bytes": 333542
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_chain1_summary.parquet",
+      "bytes": 43992
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_rep2_detail.parquet",
+      "bytes": 61992
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_rep2_nodes.parquet",
+      "bytes": 328904
+    },
+    {
+      "path": "data/phase_gap/systemB_splitmerge_rep2_summary.parquet",
+      "bytes": 43984
+    },
+    {
+      "path": "data/phase_gap/tables/gap_summary_tables.md",
+      "bytes": 14832
+    },
+    {
+      "path": "data/uav_component_replication_10seeds/branching_replication_summary.csv",
+      "bytes": 1084
+    },
+    {
+      "path": "data/uav_component_replication_10seeds/search_summary.json",
+      "bytes": 1730
+    },
+    {
+      "path": "data/uav_component_replication_10seeds/seed_replication_summary.csv",
+      "bytes": 2436
+    },
+    {
+      "path": "data/uav_component_replication_10seeds/topology_paired_differences.csv",
+      "bytes": 118085
+    },
+    {
+      "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_all_pairs_component_comparison.csv",
+      "bytes": 7563
+    },
+    {
+      "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_all_pairs_summary_for_paper.csv",
+      "bytes": 878
+    },
+    {
+      "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_component_benchmark.csv",
+      "bytes": 7498
+    },
+    {
+      "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_pair_benchmark.csv",
+      "bytes": 669247
+    },
+    {
+      "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_size_summary.csv",
+      "bytes": 582
+    },
+    {
+      "path": "data/uav_scaleup_benchmark/uav_scaleup_component_benchmark.csv",
+      "bytes": 7451
+    },
+    {
+      "path": "data/uav_scaleup_benchmark/uav_scaleup_pair_benchmark.csv",
+      "bytes": 24703
+    },
+    {
+      "path": "data/uav_scaleup_benchmark/uav_scaleup_size_summary.csv",
+      "bytes": 581
+    },
+    {
+      "path": "data/uav_scaleup_partition_decomposition/manifest.json",
+      "bytes": 1707
+    },
+    {
+      "path": "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_decomposition_by_size.csv",
+      "bytes": 815
+    },
+    {
+      "path": "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_decomposition_by_topology.csv",
+      "bytes": 10682
+    },
+    {
+      "path": "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_topologies.csv",
+      "bytes": 4538
+    },
+    {
+      "path": "data/uav_scaleup_screen/uav_scaleup_component_screen.csv",
+      "bytes": 8956
+    },
+    {
+      "path": "data/uav_scaleup_screen/uav_scaleup_component_summary.csv",
+      "bytes": 553
+    },
+    {
+      "path": "data/uav_scaleup_topology_audit/uav_scaleup_topology_diversity_detail.csv",
+      "bytes": 13564
+    },
+    {
+      "path": "data/uav_scaleup_topology_audit/uav_scaleup_topology_diversity_summary.csv",
+      "bytes": 1057
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 75
+    },
+    {
+      "path": "scripts/analyze_full_mec_functional_identifiability.py",
+      "bytes": 8738
+    },
+    {
+      "path": "scripts/analyze_mcmc_exact_alignment.py",
+      "bytes": 13153
+    },
+    {
+      "path": "scripts/analyze_split_merge.py",
+      "bytes": 7074
+    },
+    {
+      "path": "scripts/audit_direction_support_oracle.py",
+      "bytes": 3541
+    },
+    {
+      "path": "scripts/audit_ess_node_identity.py",
+      "bytes": 4781
+    },
+    {
+      "path": "scripts/audit_exact_omega.py",
+      "bytes": 9706
+    },
+    {
+      "path": "scripts/audit_systemAB_x_distribution.py",
+      "bytes": 1712
+    },
+    {
+      "path": "scripts/audit_systemA_B_mcmc_extensions.py",
+      "bytes": 3896
+    },
+    {
+      "path": "scripts/audit_systemA_B_mcmc_extensions_corrected.py",
+      "bytes": 2716
+    },
+    {
+      "path": "scripts/audit_systemA_B_role_difference.py",
+      "bytes": 2711
+    },
+    {
+      "path": "scripts/audit_uav_scaleup_topology_diversity.py",
+      "bytes": 8809
+    },
+    {
+      "path": "scripts/benchmark_peo_enumeration_vs_dp_v3_1_rssfix.py",
+      "bytes": 32065
+    },
+    {
+      "path": "scripts/benchmark_stage11_adversarial_chordal.py",
+      "bytes": 13252
+    },
+    {
+      "path": "scripts/benchmark_stage11_random_ktree.py",
+      "bytes": 11582
+    },
+    {
+      "path": "scripts/benchmark_uav_scaleup_all_pairs.py",
+      "bytes": 11015
+    },
+    {
+      "path": "scripts/benchmark_uav_scaleup_dp.py",
+      "bytes": 10978
+    },
+    {
+      "path": "scripts/compare_role_system_A_B.py",
+      "bytes": 6778
+    },
+    {
+      "path": "scripts/decompose_uav_scaleup_partition_instability.py",
+      "bytes": 14575
+    },
+    {
+      "path": "scripts/joint_support_structure_experiment.py",
+      "bytes": 11171
+    },
+    {
+      "path": "scripts/recompute_ess_from_traces.py",
+      "bytes": 7077
+    },
+    {
+      "path": "scripts/replay_split_merge.py",
+      "bytes": 8239
+    },
+    {
+      "path": "scripts/run_uav_exact_identifiability.py",
+      "bytes": 10629
+    },
+    {
+      "path": "scripts/screen_uav_scaleup.py",
+      "bytes": 3671
+    },
+    {
+      "path": "scripts/search_uav_partition_positive_controls.py",
+      "bytes": 23306
+    },
+    {
+      "path": "scripts/validate_exact_role_mechanism.py",
+      "bytes": 8670
+    },
+    {
+      "path": "stage11_baseline_bundle/README_stage11_baselines.md",
+      "bytes": 3413
+    },
+    {
+      "path": "stage11_baseline_bundle/audit_chandran_cliquetree_stage12.py",
+      "bytes": 3234
+    },
+    {
+      "path": "stage11_baseline_bundle/benchmark_chandran_peo_vs_dp.py",
+      "bytes": 8387
+    },
+    {
+      "path": "stage11_baseline_bundle/benchmark_chandran_random_ktree.py",
+      "bytes": 4128
+    },
+    {
+      "path": "stage11_baseline_bundle/benchmark_constraint_orientation_vs_dp.py",
+      "bytes": 4633
+    },
+    {
+      "path": "stage11_baseline_bundle/benchmark_three_way_fixed.py",
+      "bytes": 21893
+    },
+    {
+      "path": "stage11_baseline_bundle/chandran_peo.py",
+      "bytes": 6060
+    },
+    {
+      "path": "stage11_baseline_bundle/chandran_peo_cliquetree.py",
+      "bytes": 7024
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/README.md",
+      "bytes": 935
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/aggregate.csv",
+      "bytes": 2998
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/environment.txt",
+      "bytes": 268
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/experiment_config.json",
+      "bytes": 339
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/graph_hash_crosswalk.csv",
+      "bytes": 10734
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/report.txt",
+      "bytes": 866
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/stage13_dedup_by_instance.csv",
+      "bytes": 2740
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/instance_manifest.csv",
+      "bytes": 1191
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/pair_checks.csv",
+      "bytes": 36222
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run_summary.csv",
+      "bytes": 14362
+    },
+    {
+      "path": "stage11_baseline_bundle/direction_support_instrumented.py",
+      "bytes": 5072
+    },
+    {
+      "path": "stage11_baseline_bundle/merge_chandran_cross_size.py",
+      "bytes": 4301
+    },
+    {
+      "path": "stage11_baseline_bundle/run_stage12_dp_oracle_support_audit.py",
+      "bytes": 14089
+    },
+    {
+      "path": "stage11_baseline_bundle/run_stage12_full_support_audit.py",
+      "bytes": 9442
+    },
+    {
+      "path": "stage11_baseline_bundle/test_chandran_exhaustive_n5.py",
+      "bytes": 1978
+    },
+    {
+      "path": "stage11_baseline_bundle/test_chandran_init_equivalence.py",
+      "bytes": 1740
+    },
+    {
+      "path": "stage11_baseline_bundle/verify_stage13_graph_hash_dedup.py",
+      "bytes": 7123
+    },
+    {
+      "path": "supplementary/theorem_checks/arbitrary_forbidden_set_intersection_result.json",
+      "bytes": 1789
+    },
+    {
+      "path": "supplementary/theorem_checks/common_prefix_clique_bridge_result.json",
+      "bytes": 415
+    },
+    {
+      "path": "supplementary/theorem_checks/common_prefix_intersection_equality_result.json",
+      "bytes": 180
+    },
+    {
+      "path": "supplementary/theorem_checks/global_clique_component_bridges_result.json",
+      "bytes": 11391
+    },
+    {
+      "path": "supplementary/theorem_checks/global_common_prefix_bridge_result.json",
+      "bytes": 308
+    },
+    {
+      "path": "supplementary/theorem_checks/global_quasiconcavity_result.json",
+      "bytes": 326
+    },
+    {
+      "path": "supplementary/theorem_checks/local_clique_bridge_result.json",
+      "bytes": 295
+    },
+    {
+      "path": "supplementary/theorem_checks/partition_identifiability_examples.json",
+      "bytes": 7314
+    },
+    {
+      "path": "supplementary/theorem_checks/pure_sink_identifiability_counterexample.json",
+      "bytes": 1024
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/compare_sampling_n4.py",
+      "bytes": 3712
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/exact_dt_probability_n4.py",
+      "bytes": 7690
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/exact_mec_n4.py",
+      "bytes": 2172
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/export_tables.py",
+      "bytes": 2529
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/plot_phase.py",
+      "bytes": 2630
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/run_sweep.py",
+      "bytes": 16337
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/sanity_check.py",
+      "bytes": 1568
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py",
+      "bytes": 4643
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/verify_chain_property.py",
+      "bytes": 4888
+    },
+    {
+      "path": "uavrec/experiments/phase_gap/verify_covered_reversal_n4.py",
+      "bytes": 4415
+    },
+    {
+      "path": "uavrec/generator/params.py",
+      "bytes": 1952
+    },
+    {
+      "path": "uavrec/generator/topology.py",
+      "bytes": 7240
+    },
+    {
+      "path": "uavrec/graph/cpdag.py",
+      "bytes": 5921
+    },
+    {
+      "path": "uavrec/graph/dag.py",
+      "bytes": 798
+    },
+    {
+      "path": "uavrec/graph/direction_support.py",
+      "bytes": 5072
+    },
+    {
+      "path": "uavrec/mec/functional_identifiability.py",
+      "bytes": 5646
+    },
+    {
+      "path": "uavrec/mec/identifiability.py",
+      "bytes": 9771
+    },
+    {
+      "path": "uavrec/mec/mcmc.py",
+      "bytes": 1441
+    },
+    {
+      "path": "uavrec/mec/role.py",
+      "bytes": 2701
+    },
+    {
+      "path": "uavrec/mec/sampler.py",
+      "bytes": 3268
+    },
+    {
+      "path": "uavrec/metrics/gap.py",
+      "bytes": 18660
+    },
+    {
+      "path": "validate_general_role_theory.py",
+      "bytes": 12423
+    },
+    {
+      "path": "verify_all_peo_global_extensions.py",
+      "bytes": 14512
+    },
+    {
+      "path": "verify_boundary_role_theory.py",
+      "bytes": 9699
+    },
+    {
+      "path": "verify_chordal_peo_support.py",
+      "bytes": 3542
+    },
+    {
+      "path": "verify_general_cpdag_mec.py",
+      "bytes": 7544
+    },
+    {
+      "path": "verify_global_chain_components.py",
+      "bytes": 13864
+    },
+    {
+      "path": "verify_pair_direction_support_dp.py",
+      "bytes": 9759
+    },
+    {
+      "path": "verify_partition_identifiability.py",
+      "bytes": 12134
+    },
+    {
+      "path": "verify_partition_structure_generalization.py",
+      "bytes": 6783
+    },
+    {
+      "path": "verify_pure_sink_role_theory.py",
+      "bytes": 14260
+    },
+    {
+      "path": "verify_role_identifiability.py",
+      "bytes": 6924
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 654
+    },
+    {
+      "path": "README.md",
+      "bytes": 7349
+    },
+    {
+      "path": "PAPER_RESULT_MAPPING.md",
+      "bytes": 9959
+    }
+  ],
+  "archive_separately": [
+    {
+      "path": "data/joint_support_structure_experiment/instance_pair_summary.csv",
+      "bytes": 50367476
+    },
+    {
+      "path": "data/joint_support_structure_experiment/nonadjacent_boundary_analysis.csv",
+      "bytes": 8653661
+    },
+    {
+      "path": "data/joint_support_structure_experiment/row_level_statistics.csv",
+      "bytes": 60991052
+    },
+    {
+      "path": "data/uav_component_replication_10seeds/all_topology_identifiability.csv",
+      "bytes": 172423742
+    },
+    {
+      "path": "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_unstable_pairs.csv",
+      "bytes": 16416828
+    }
+  ],
+  "needs_review": [],
+  "exclude": [
+    "PEO_DP_CODE_AUDIT.txt",
+    "UAV_BENCHMARK_CORE_AUDIT.txt",
+    "UAV_TOPOLOGY_RECONSTRUCTION_AUDIT.txt",
+    "data/Aq_invariance_random_chordal/result.json",
+    "data/clique_tree_convex_dp_v2/summary.json",
+    "data/clique_tree_convex_dp_v2_node_profile/debug_actual_A_bound_violations.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_case_cost_summary.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_case_summary.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_depth_costs.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_node_costs.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_node_profile.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_refined_structure.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_refined_structure_summary.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/n500_site_costs.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/smoke_profile.csv",
+    "data/clique_tree_convex_dp_v2_node_profile/smoke_profile_tree_coordinates.csv",
+    "data/clique_tree_convex_dp_v2_scale/summary.csv",
+    "data/clique_tree_convex_dp_v2_scale/summary.json",
+    "data/clique_tree_convex_dp_v2_scale_instrumented/summary.csv",
+    "data/clique_tree_convex_dp_v2_scale_instrumented/summary.json",
+    "data/phase_gap/ess_audit_chain1/detail.parquet",
+    "data/phase_gap/ess_audit_chain1/nodes.parquet",
+    "data/phase_gap/ess_audit_chain1/summary.parquet",
+    "data/phase_gap/ess_audit_chain2/detail.parquet",
+    "data/phase_gap/ess_audit_chain2/nodes.parquet",
+    "data/phase_gap/ess_audit_chain2/summary.parquet",
+    "data/phase_gap/ess_audit_smoke/detail.parquet",
+    "data/phase_gap/ess_audit_smoke/summary.parquet",
+    "data/phase_gap/ess_audit_smoke/traces/branching_1_topology_000.npz",
+    "data/uav_component_level/all_topology_identifiability.csv",
+    "data/uav_component_level/all_topology_identifiability.jsonl",
+    "data/uav_component_level/component_size_instability_summary.csv",
+    "data/uav_component_level/positive_candidates_full.json",
+    "data/uav_component_level/positive_candidates_summary.csv",
+    "data/uav_component_level/search_progress.json",
+    "data/uav_component_level/search_summary.json",
+    "data/uav_component_pair_rates/all_topology_identifiability.csv",
+    "data/uav_component_pair_rates/all_topology_identifiability.jsonl",
+    "data/uav_component_pair_rates/positive_candidates_full.json",
+    "data/uav_component_pair_rates/positive_candidates_summary.csv",
+    "data/uav_component_pair_rates/search_progress.json",
+    "data/uav_component_pair_rates/search_summary.json",
+    "data/uav_partition_crosscheck/all_topology_identifiability.csv",
+    "data/uav_partition_crosscheck/all_topology_identifiability.jsonl",
+    "data/uav_partition_crosscheck/positive_candidates_full.json",
+    "data/uav_partition_crosscheck/positive_candidates_summary.csv",
+    "data/uav_partition_crosscheck/search_progress.json",
+    "data/uav_partition_crosscheck/search_summary.json",
+    "data/uav_partition_pair_diagnostics/all_topology_identifiability.csv",
+    "data/uav_partition_pair_diagnostics/all_topology_identifiability.jsonl",
+    "data/uav_partition_pair_diagnostics/positive_candidates_full.json",
+    "data/uav_partition_pair_diagnostics/positive_candidates_summary.csv",
+    "data/uav_partition_pair_diagnostics/search_progress.json",
+    "data/uav_partition_pair_diagnostics/search_summary.json",
+    "data/uav_partition_positive_search/all_topology_identifiability.csv",
+    "data/uav_partition_positive_search/all_topology_identifiability.jsonl",
+    "data/uav_partition_positive_search/positive_candidates_full.json",
+    "data/uav_partition_positive_search/positive_candidates_summary.csv",
+    "data/uav_partition_positive_search/search_progress.json",
+    "data/uav_partition_positive_search/search_summary.json",
+    "data/uav_positive_c3/all_topology_identifiability.csv",
+    "data/uav_positive_c3/all_topology_identifiability.jsonl",
+    "data/uav_positive_c3/positive_candidates_full.json",
+    "data/uav_positive_c3/positive_candidates_summary.csv",
+    "data/uav_positive_c3/search_progress.json",
+    "data/uav_positive_c3/search_summary.json",
+    "data/uav_positive_c5/all_topology_identifiability.csv",
+    "data/uav_positive_c5/all_topology_identifiability.jsonl",
+    "data/uav_positive_c5/positive_candidates_full.json",
+    "data/uav_positive_c5/positive_candidates_summary.csv",
+    "data/uav_positive_c5/search_progress.json",
+    "data/uav_positive_c5/search_summary.json",
+    "data/uav_positive_k2/all_topology_identifiability.csv",
+    "data/uav_positive_k2/all_topology_identifiability.jsonl",
+    "data/uav_positive_k2/positive_candidates_full.json",
+    "data/uav_positive_k2/positive_candidates_summary.csv",
+    "data/uav_positive_k2/search_progress.json",
+    "data/uav_positive_k2/search_summary.json",
+    "data/uav_positive_k6/all_topology_identifiability.csv",
+    "data/uav_positive_k6/all_topology_identifiability.jsonl",
+    "data/uav_positive_k6/positive_candidates_full.json",
+    "data/uav_positive_k6/positive_candidates_summary.csv",
+    "data/uav_positive_k6/search_progress.json",
+    "data/uav_positive_k6/search_summary.json",
+    "data/uav_positive_random_skeleton_c4/all_topology_identifiability.csv",
+    "data/uav_positive_random_skeleton_c4/all_topology_identifiability.jsonl",
+    "data/uav_positive_random_skeleton_c4/positive_candidates_full.json",
+    "data/uav_positive_random_skeleton_c4/positive_candidates_summary.csv",
+    "data/uav_positive_random_skeleton_c4/search_progress.json",
+    "data/uav_positive_random_skeleton_c4/search_summary.json",
+    "data/uav_positive_stratified_skeleton_c4/all_topology_identifiability.csv",
+    "data/uav_positive_stratified_skeleton_c4/all_topology_identifiability.jsonl",
+    "data/uav_positive_stratified_skeleton_c4/positive_candidates_full.json",
+    "data/uav_positive_stratified_skeleton_c4/positive_candidates_summary.csv",
+    "data/uav_positive_stratified_skeleton_c4/search_progress.json",
+    "data/uav_positive_stratified_skeleton_c4/search_summary.json",
+    "data/uav_terminal_mild_heterogeneous/all_topology_identifiability.csv",
+    "data/uav_terminal_mild_heterogeneous/all_topology_identifiability.jsonl",
+    "data/uav_terminal_mild_heterogeneous/positive_candidates_full.json",
+    "data/uav_terminal_mild_heterogeneous/positive_candidates_summary.csv",
+    "data/uav_terminal_mild_heterogeneous/search_progress.json",
+    "data/uav_terminal_mild_heterogeneous/search_summary.json",
+    "data/uav_terminal_strong_heterogeneous/all_topology_identifiability.csv",
+    "data/uav_terminal_strong_heterogeneous/all_topology_identifiability.jsonl",
+    "data/uav_terminal_strong_heterogeneous/positive_candidates_full.json",
+    "data/uav_terminal_strong_heterogeneous/positive_candidates_summary.csv",
+    "data/uav_terminal_strong_heterogeneous/search_progress.json",
+    "data/uav_terminal_strong_heterogeneous/search_summary.json",
+    "data/uav_terminal_uniform/all_topology_identifiability.csv",
+    "data/uav_terminal_uniform/all_topology_identifiability.jsonl",
+    "data/uav_terminal_uniform/positive_candidates_full.json",
+    "data/uav_terminal_uniform/positive_candidates_summary.csv",
+    "data/uav_terminal_uniform/search_progress.json",
+    "data/uav_terminal_uniform/search_summary.json",
+    "data/uav_unstable_pair_details/all_topology_identifiability.csv",
+    "data/uav_unstable_pair_details/all_topology_identifiability.jsonl",
+    "data/uav_unstable_pair_details/positive_candidates_full.json",
+    "data/uav_unstable_pair_details/positive_candidates_summary.csv",
+    "data/uav_unstable_pair_details/search_progress.json",
+    "data/uav_unstable_pair_details/search_summary.json",
+    "github_experiment_mapping.txt",
+    "github_file_inventory.txt",
+    "github_followup.txt",
+    "github_followup2.txt",
+    "github_source_structure.txt",
+    "scripts/analyze_clique_tree_actual_A.py",
+    "scripts/analyze_clique_tree_convex_dp_v2_profile.py",
+    "scripts/analyze_clique_tree_refined_bound.py",
+    "scripts/audit_uav_scaleup_topology_diversity.py.bak",
+    "scripts/benchmark_clique_tree_convex_dp_v2.py",
+    "scripts/benchmark_clique_tree_convex_dp_v2.py.pre_instrumented.bak",
+    "scripts/debug_actual_A_bound.py",
+    "scripts/diagnose_exact_skeleton_classes.py.bak",
+    "scripts/test_arbitrary_forbidden_set_intersection.py.bak",
+    "scripts/verify_clique_tree_convex_dp.py",
+    "scripts/verify_clique_tree_convex_dp.py.bak",
+    "scripts/verify_clique_tree_convex_dp_v2.py",
+    "scripts/verify_clique_tree_convex_dp_v2.py.bak",
+    "scripts/verify_clique_tree_convex_dp_v2.py.before_node_profile.bak",
+    "scripts/verify_clique_tree_convex_dp_v2.py.before_tree_coordinates.bak",
+    "scripts/verify_local_cardinality_interval.py",
+    "scripts/verify_local_cardinality_interval.py.bak",
+    "six_node_partition_audit.txt",
+    "uavrec/experiments/phase_gap/run_sweep.py.bak",
+    "uavrec/experiments/phase_gap/run_sweep.py.ess_audit.bak",
+    "uavrec/generator/params.py.bak",
+    "uavrec/generator/topology.py.bak",
+    "uavrec/generator/topology.py.before_skeleton_fix",
+    "uavrec/generator/topology.py.pre_fix",
+    "uavrec/metrics/gap.py.bak",
+    "uavrec/metrics/gap.py.ess_audit.bak",
+    "uavrec/metrics/gap.py.pre_ess_fix.bak",
+    "uavrec/metrics/gap.py.pre_ess_status.bak",
+    "verify_pair_direction_support_dp.py.bak_module_integration",
+    "data/uav_component_replication_10seeds/all_topology_identifiability.jsonl",
+    "data/algorithm_benchmark_stage11/chandran_random_ktree_rerun_20261127/run.log",
+    "data/algorithm_benchmark_stage11/constraint_orientation_rerun_20261127/run.log",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_000.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_001.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_002.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_003.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_004.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_005.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_006.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_007.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_008.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_009.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_010.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_011.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_012.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_013.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_014.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_015.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_016.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_017.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_018.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_019.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_020.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_021.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_022.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_023.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_024.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_025.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_026.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_027.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_028.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_1_topology_029.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_000.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_001.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_002.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_003.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_004.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_005.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_006.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_007.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_008.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_009.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_010.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_011.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_012.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_013.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_014.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_015.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_016.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_017.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_018.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_019.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_020.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_021.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_022.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_023.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_024.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_025.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_026.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_027.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_028.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_2_topology_029.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_000.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_001.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_002.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_003.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_004.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_005.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_006.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_007.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_008.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_009.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_010.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_011.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_012.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_013.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_014.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_015.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_016.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_017.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_018.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_019.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_020.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_021.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_022.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_023.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_024.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_025.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_026.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_027.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_028.npz",
+    "data/phase_gap/ess_audit_chain1/traces/branching_3_topology_029.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_000.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_001.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_002.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_003.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_004.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_005.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_006.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_007.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_008.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_009.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_010.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_011.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_012.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_013.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_014.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_015.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_016.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_017.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_018.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_019.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_020.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_021.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_022.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_023.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_024.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_025.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_026.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_027.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_028.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_1_topology_029.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_000.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_001.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_002.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_003.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_004.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_005.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_006.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_007.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_008.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_009.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_010.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_011.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_012.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_013.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_014.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_015.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_016.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_017.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_018.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_019.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_020.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_021.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_022.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_023.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_024.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_025.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_026.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_027.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_028.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_2_topology_029.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_000.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_001.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_002.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_003.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_004.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_005.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_006.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_007.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_008.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_009.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_010.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_011.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_012.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_013.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_014.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_015.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_016.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_017.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_018.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_019.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_020.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_021.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_022.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_023.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_024.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_025.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_026.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_027.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_028.npz",
+    "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_029.npz",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run.log"
+  ],
+  "missing_expected_paths": []
+}

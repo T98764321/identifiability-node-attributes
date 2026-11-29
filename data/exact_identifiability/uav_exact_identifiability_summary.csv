@@ -1,0 +1,4 @@
+branching,n_topologies,A_all_nodes_stable_rate,A_partition_identifiable_rate,B_all_nodes_stable_rate,B_partition_identifiable_rate,A_B_node_disagreement_rate,A_B_partition_disagreement_rate,mean_A_node_stability,mean_B_node_stability,mean_A_pair_stability,mean_B_pair_stability,mean_max_component_size,mean_runtime_seconds
+1,30,0.0,0.0,0.0,0.0,0.0,0.0,0.2222222222222222,0.2222222222222222,0.4,0.4,7.0,0.01007374127705892
+2,30,0.0,0.0,0.0,0.0,0.0,0.0,0.2222222222222222,0.2222222222222222,0.3873015873015873,0.3873015873015873,7.0,0.011766274770100912
+3,30,0.0,0.0,0.0,0.0,0.0,0.0,0.2222222222222222,0.2222222222222222,0.3873015873015873,0.3873015873015873,7.0,0.012877782185872396

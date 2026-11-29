@@ -1,0 +1,9 @@
+{
+  "connected_graphs_checked": 994,
+  "connected_chordal_graphs": 352,
+  "summary": {
+    "local_pairs": 6018,
+    "equal_intersection": 6018
+  },
+  "strict_subset_examples": []
+}
