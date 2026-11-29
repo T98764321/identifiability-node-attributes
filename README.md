@@ -213,4 +213,3 @@ This repository accompanies the paper:
 
 *Identifiability of Node Attributes and Unlabeled Functional Partitions*
 
-It does not contain the materials for the separate paper on weighted monophonic-convex optimization on chordal graphs.
