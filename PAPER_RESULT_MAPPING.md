@@ -128,4 +128,4 @@ The mapping above identifies the principal provenance of each paper table. It do
 
 ## 7. Scope
 
-This repository accompanies **“Identifiability of Node Attributes and Unlabeled Functional Partitions”** only. It does not contain the implementation or experimental materials for the separate paper on weighted monophonic-convex optimization on chordal graphs.
+This repository accompanies **“Identifiability of Node Attributes and Unlabeled Functional Partitions”** only. 
