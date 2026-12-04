@@ -4,12 +4,14 @@ from collections import defaultdict, Counter
 import numpy as np
 
 from uavrec.graph.cpdag import to_cpdag
+from uavrec.mec.mcmc import sample_equivalent_dags_mcmc
 from uavrec.mec.role import derive_roles, partition_mismatch
 
 
 BURN_IN = 5000
 N_SAMPLES = 20000
 SEED = 20261125
+MAX_TV_DISTANCE = 0.10
 
 
 def all_dags_n4():
@@ -52,42 +54,6 @@ def dag_key(adj):
     return tuple(map(int, adj.flatten()))
 
 
-def mcmc_step(adj, rng):
-    # Laziness guarantees aperiodicity.
-    if rng.random() < 0.5:
-        return adj
-
-    n = adj.shape[0]
-    edges = [
-        (u, v)
-        for u in range(n)
-        for v in range(u + 1, n)
-        if adj[u, v] or adj[v, u]
-    ]
-
-    if not edges:
-        return adj
-
-    u, v = edges[rng.integers(len(edges))]
-
-    if adj[u, v]:
-        tail, head = u, v
-    else:
-        tail, head = v, u
-
-    parents_tail = set(np.where(adj[:, tail] == 1)[0])
-    parents_head = set(np.where(adj[:, head] == 1)[0])
-
-    if parents_head != parents_tail | {tail}:
-        return adj
-
-    new_adj = adj.copy()
-    new_adj[tail, head] = 0
-    new_adj[head, tail] = 1
-
-    return new_adj
-
-
 def main():
     rng = np.random.default_rng(SEED)
 
@@ -102,6 +68,7 @@ def main():
     print("MEC classes:", len(classes))
     print("Burn-in:", BURN_IN)
     print("Samples per MEC:", N_SAMPLES)
+    print("Production sampler: uavrec.mec.mcmc.sample_equivalent_dags_mcmc")
 
     all_tv = []
     exact_gaps = []
@@ -109,28 +76,41 @@ def main():
 
     for mec_key, dags in classes.items():
         keys = list(dags.keys())
+        state_keys = set(keys)
         m = len(keys)
 
-        # Start from one valid DAG in this MEC.
+        # Exercise the production sampler, rather than a local copy of
+        # the covered-edge-reversal transition.
         current = dags[keys[0]].copy()
+        samples = sample_equivalent_dags_mcmc(
+            current,
+            burn_in=BURN_IN,
+            n_samples=N_SAMPLES,
+            rng=rng,
+        )
+        counts = Counter(dag_key(sample) for sample in samples)
 
-        counts = Counter()
+        unexpected = set(counts) - state_keys
+        if unexpected:
+            raise AssertionError(
+                "Production MCMC left its starting MEC: "
+                f"{len(unexpected)} unexpected DAG states"
+            )
 
-        for _ in range(BURN_IN):
-            current = mcmc_step(current, rng)
+        missing = state_keys - set(counts)
+        if missing:
+            raise AssertionError(
+                "Production MCMC failed to visit every n=4 MEC state: "
+                f"{len(missing)} of {m} states were not observed"
+            )
 
-        for _ in range(N_SAMPLES):
-            current = mcmc_step(current, rng)
-            counts[dag_key(current)] += 1
-
-        # Empirical distribution versus uniform distribution.
+        # Empirical distribution versus the exact uniform distribution.
         tv = 0.5 * sum(
             abs(counts[k] / N_SAMPLES - 1.0 / m)
             for k in keys
         )
         all_tv.append(tv)
 
-        # Estimate Gap for every original DAG in this MEC.
         sampled_dags = [
             (dags[k], counts[k] / N_SAMPLES)
             for k in keys
@@ -157,12 +137,14 @@ def main():
             estimated_gaps.append(float(estimated_gap))
 
     errors = np.array(estimated_gaps) - np.array(exact_gaps)
+    max_tv = float(np.max(all_tv))
 
-    print("\n--- MCMC distribution diagnostics ---")
+    print("\n--- Production MCMC distribution diagnostics ---")
     print("Mean TV distance:", float(np.mean(all_tv)))
     print("Median TV distance:", float(np.median(all_tv)))
     print("P90 TV distance:", float(np.percentile(all_tv, 90)))
-    print("Maximum TV distance:", float(np.max(all_tv)))
+    print("Maximum TV distance:", max_tv)
+    print("Required maximum TV distance:", MAX_TV_DISTANCE)
 
     print("\n--- Gap estimation versus exact uniform result ---")
     print("Exact mean Gap:", float(np.mean(exact_gaps)))
@@ -171,6 +153,15 @@ def main():
     print("Mean absolute error:", float(np.mean(np.abs(errors))))
     print("RMSE:", float(np.sqrt(np.mean(errors ** 2))))
     print("Maximum absolute error:", float(np.max(np.abs(errors))))
+
+    if max_tv > MAX_TV_DISTANCE:
+        raise AssertionError(
+            f"Production MCMC uniformity check failed: max TV "
+            f"{max_tv:.6f} exceeds {MAX_TV_DISTANCE:.6f}"
+        )
+
+    print("\nPASS: production MCMC stayed within each MEC and met "
+          "the n=4 uniformity tolerance.")
 
 
 if __name__ == "__main__":
