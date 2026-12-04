@@ -1,6 +1,6 @@
 {
   "paper": "Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence",
-  "status": "provisional_whitelist_no_files_moved",
+  "status": "provisional_whitelist_includes_v29_mcmc_ess_audit_no_files_moved",
   "direct_include": [
     {
       "path": ".gitignore",
@@ -431,16 +431,20 @@
       "bytes": 1057
     },
     {
+      "path": "docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md",
+      "bytes": 6279
+    },
+    {
       "path": "PAPER_RESULT_MAPPING.md",
       "bytes": 11846
     },
     {
       "path": "README.md",
-      "bytes": 10625
+      "bytes": 12121
     },
     {
       "path": "RELEASE_MANIFEST.md",
-      "bytes": 10841
+      "bytes": 11770
     },
     {
       "path": "requirements.txt",
@@ -464,11 +468,19 @@
     },
     {
       "path": "scripts/audit_ess_node_identity.py",
-      "bytes": 4781
+      "bytes": 6250
+    },
+    {
+      "path": "scripts/audit_ess_recomputation.py",
+      "bytes": 8663
     },
     {
       "path": "scripts/audit_exact_omega.py",
       "bytes": 9706
+    },
+    {
+      "path": "scripts/audit_mcmc_chain_protocol.py",
+      "bytes": 8004
     },
     {
       "path": "scripts/audit_systemA_B_mcmc_extensions_corrected.py",
@@ -1324,5 +1336,9 @@
     "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/pair_supports.csv",
     "stage11_baseline_bundle/data/algorithm_benchmark_stage12/random_ktree_n14/random_ktree_chandran_pair_checks.csv"
   ],
-  "missing_expected_paths": []
+  "missing_expected_paths": [],
+  "release_notes": [
+    "The V29 MCMC/ESS audit report and all three read-only audit scripts are included in direct_include.",
+    "Raw MCMC trace inputs remain excluded from the ordinary source snapshot and require a separately documented data asset or regeneration."
+  ]
 }
