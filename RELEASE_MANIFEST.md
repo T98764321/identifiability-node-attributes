@@ -131,14 +131,29 @@ These outputs validate PEO initialization and support agreement with
 the relevant oracle; they are correctness-validation artifacts and
 must be distinguished from performance results.
 
-The merged DP-oracle audit contains 68 instances: 50 are marked
-`SUPPORT_EXACT` and 18 are marked `INCOMPLETE`. The incomplete instances
-must not be described as successful support validations.
+The reconciled merged DP-oracle audit contains 68 unique instances: 52 are
+marked `SUPPORT_EXACT` and 16 are marked `INCOMPLETE`. Two existing
+`n=14`, `k=3` instances (seeds `20261201` and `20261202`) were rerun with
+a four-million PEO cap. For each rerun, both generators completed all 91
+unordered pairs, with zero missing support, invalid PEOs, or mismatches.
+The reruns do not add graph samples; they replace the earlier capped
+attempts for the same graph keys in the merged summary and pair-support
+files. The append-only audit log retains both the original capped attempts
+and the successful reruns.
 
-In the Stage 12 n=14 random-k-tree benchmark, the Chandran runs reached
-the PEO output cap on all 15 instances. Their capped times are not
-completed runtime measurements, and the results do not establish a
-completed-run speedup over the DP method.
+The four PEO counts for the successful reruns were 3,518,281 and 3,942,793
+for seed `20261201` (original and clique-tree generators, respectively),
+and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16
+instances are incomplete and must not be described as successful support
+validations. The detailed Stage 12 files are distributed as a companion
+archive, with SHA256 checksums, rather than as ordinary GitHub-tracked files.
+
+In the separate Stage 12 n=14 random-k-tree performance benchmark, the
+Chandran runs reached the two-million PEO output cap on all 15 instances.
+Their capped times are not completed runtime measurements, and the results
+do not establish a completed-run speedup over the DP method. This
+performance benchmark must not be conflated with the DP-oracle support
+correctness audit or its two successful four-million-cap reruns.
 
 ### 4.6 UAV scale-up benchmarks
 
@@ -192,9 +207,22 @@ Relevant post-processing scripts:
 - `scripts/recompute_ess_from_traces.py`
 - `scripts/validate_exact_role_mechanism.py`
 - `scripts/replay_split_merge.py`
+- `scripts/test_split_merge_paired.py`
 
-MCMC traces are large generated artifacts. They should be archived or
-distributed separately rather than automatically committed to Git.
+MCMC traces are large generated artifacts and are excluded from the ordinary
+GitHub snapshot. The ESS post-processing script expects 90 `.npz` files per
+chain under `data/phase_gap/ess_audit_chain1/traces/` and
+`data/phase_gap/ess_audit_chain2/traces/`, each with 50,000 samples and
+10,000 burn-in iterations. These files must be supplied separately or regenerated from the documented
+sweep configurations.
+The ESS script does not compute split-\(\widehat R\); the paper's
+rank-normalized and folded split-\(\widehat R\) diagnostics are a
+separate analysis. The paper's topology-paired split-minus-merge table is
+reproduced from `data/phase_gap/splitmerge_topology_paired_90.csv` by
+`scripts/test_split_merge_paired.py`; the script writes
+`data/phase_gap/splitmerge_paired_significance.csv` using 200,000
+percentile-bootstrap resamples (seed 20261127), exact two-sided sign tests,
+and Holm adjustment across the three branching conditions.
 
 ### 5.3 Expanded 40-topology exact analysis
 

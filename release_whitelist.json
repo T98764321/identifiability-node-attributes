@@ -3,8 +3,20 @@
   "status": "provisional_whitelist_no_files_moved",
   "direct_include": [
     {
+      "path": ".gitignore",
+      "bytes": 654
+    },
+    {
+      "path": "PAPER_RESULT_MAPPING.md",
+      "bytes": 11797
+    },
+    {
+      "path": "README.md",
+      "bytes": 10308
+    },
+    {
       "path": "RELEASE_MANIFEST.md",
-      "bytes": 7143
+      "bytes": 10337
     },
     {
       "path": "audit_identifiability_preprocess_all_mecs.py",
@@ -216,7 +228,7 @@
     },
     {
       "path": "data/joint_support_structure_experiment/aggregate_counts.csv",
-      "bytes": 875
+      "bytes": 842
     },
     {
       "path": "data/joint_support_structure_experiment/manifest.json",
@@ -224,7 +236,7 @@
     },
     {
       "path": "data/joint_support_structure_experiment/minimal_counterexamples.csv",
-      "bytes": 1737
+      "bytes": 1728
     },
     {
       "path": "data/joint_support_structure_experiment/nonadjacent_monotonicity_exceptions.csv",
@@ -307,6 +319,10 @@
       "bytes": 7684
     },
     {
+      "path": "data/phase_gap/splitmerge_paired_significance.csv",
+      "bytes": 529
+    },
+    {
       "path": "data/phase_gap/splitmerge_significance_21tests.csv",
       "bytes": 3610
     },
@@ -340,11 +356,11 @@
     },
     {
       "path": "data/phase_gap/tables/gap_summary_tables.md",
-      "bytes": 14832
+      "bytes": 14831
     },
     {
       "path": "data/uav_component_replication_10seeds/branching_replication_summary.csv",
-      "bytes": 1084
+      "bytes": 1077
     },
     {
       "path": "data/uav_component_replication_10seeds/search_summary.json",
@@ -352,11 +368,11 @@
     },
     {
       "path": "data/uav_component_replication_10seeds/seed_replication_summary.csv",
-      "bytes": 2436
+      "bytes": 2375
     },
     {
       "path": "data/uav_component_replication_10seeds/topology_paired_differences.csv",
-      "bytes": 118085
+      "bytes": 116284
     },
     {
       "path": "data/uav_scaleup_all_pairs_benchmark/uav_scaleup_all_pairs_component_comparison.csv",
@@ -424,7 +440,7 @@
     },
     {
       "path": "requirements.txt",
-      "bytes": 75
+      "bytes": 104
     },
     {
       "path": "scripts/analyze_full_mec_functional_identifiability.py",
@@ -523,6 +539,10 @@
       "bytes": 23306
     },
     {
+      "path": "scripts/test_split_merge_paired.py",
+      "bytes": 5312
+    },
+    {
       "path": "scripts/validate_exact_role_mechanism.py",
       "bytes": 8670
     },
@@ -576,7 +596,7 @@
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/graph_hash_crosswalk.csv",
-      "bytes": 10734
+      "bytes": 10641
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/report.txt",
@@ -584,7 +604,7 @@
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/graph_hash_dedup_report/stage13_dedup_by_instance.csv",
-      "bytes": 2740
+      "bytes": 2715
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/instance_manifest.csv",
@@ -676,7 +696,7 @@
     },
     {
       "path": "uavrec/experiments/phase_gap/export_tables.py",
-      "bytes": 2529
+      "bytes": 2424
     },
     {
       "path": "uavrec/experiments/phase_gap/plot_phase.py",
@@ -696,7 +716,7 @@
     },
     {
       "path": "uavrec/experiments/phase_gap/verify_chain_property.py",
-      "bytes": 4888
+      "bytes": 4716
     },
     {
       "path": "uavrec/experiments/phase_gap/verify_covered_reversal_n4.py",
@@ -789,18 +809,6 @@
     {
       "path": "verify_role_identifiability.py",
       "bytes": 6924
-    },
-    {
-      "path": ".gitignore",
-      "bytes": 654
-    },
-    {
-      "path": "README.md",
-      "bytes": 7349
-    },
-    {
-      "path": "PAPER_RESULT_MAPPING.md",
-      "bytes": 9959
     }
   ],
   "archive_separately": [

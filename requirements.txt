@@ -4,3 +4,5 @@ matplotlib>=3.7
 pyyaml>=6.0
 tqdm>=4.65
 pyagrum>=1.5
+networkx>=3.0
+pyarrow>=12.0

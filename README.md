@@ -35,6 +35,8 @@ The dependencies include:
 - PyYAML
 - tqdm
 - pyAgrum
+- NetworkX (graph construction and benchmark families)
+- PyArrow (Parquet input/output used by MCMC post-processing)
 
 ## 3. Reproducing Experiments
 
@@ -85,9 +87,28 @@ data/algorithm_benchmark_stage11/
 python scripts/benchmark_stage11_random_ktree.py
 ```
 
-This experiment evaluates the dynamic-programming algorithm on random-growth k-tree instances of different sizes and clique widths.
+This experiment evaluates the dynamic-programming algorithm on random-growth k-tree instances of different sizes and clique widths. The default run uses the script's configured size, width, seed, timeout, and PEO-cap settings; consult `--help` before launching a full benchmark.
 
-### 3.5 UAV Scale-Up Benchmarks
+### 3.5 Stage 12 PEO-support correctness audit
+
+The Stage 12 DP-oracle audit compares both Chandran-style PEO generators with the exact pair-support DP. Its result bundle is distributed separately from the ordinary repository files (see `RELEASE_MANIFEST.md`). The merged audit currently records 68 unique instances: 52 `SUPPORT_EXACT` and 16 `INCOMPLETE`. Incomplete cases are resource-limited or otherwise unfinished and are not counted as successful validations.
+
+To rerun the two completed `n=14`, `k=3` instances with an explicit four-million PEO cap, run from the repository root:
+
+```bash
+cd stage11_baseline_bundle
+python run_stage12_dp_oracle_support_audit.py \
+  --max-peos 4000000 \
+  --timeout 180 \
+  --dp-timeout 900 \
+  --include-keys 'random_ktree:n14:k3:seed20261201,random_ktree:n14:k3:seed20261202' \
+  --outdir data/algorithm_benchmark_stage12/dp_oracle_support_audit_4m_rerun
+cd ..
+```
+
+The two keys are reruns of existing graph instances, not additional samples. The audit log and CSV outputs should be retained together; do not append rerun pair rows to the merged CSVs without replacing the corresponding capped rows.
+
+### 3.6 UAV Scale-Up Benchmarks
 
 ```bash
 python scripts/benchmark_uav_scaleup_all_pairs.py \
@@ -99,7 +120,7 @@ This benchmark evaluates pairwise support computations on larger UAV instances.
 
 Additional screening and instability-decomposition experiments are implemented in the corresponding scripts under `scripts/`.
 
-### 3.6 Exact UAV Identifiability Analysis
+### 3.7 Exact UAV Identifiability Analysis
 
 ```bash
 python scripts/run_uav_exact_identifiability.py
@@ -113,13 +134,13 @@ The associated results are stored under:
 data/exact_identifiability/
 ```
 
-### 3.7 Effective Sample Size Recalculation
+### 3.8 Effective Sample Size Recalculation
 
 ```bash
 python scripts/recompute_ess_from_traces.py
 ```
 
-This script recomputes effective sample size (ESS) summaries from the stored MCMC traces.
+This script recomputes effective sample size (ESS) summaries from the MCMC trace files. It expects exactly 90 `.npz` files in each of the two input directories listed in Section 7, with 50,000 samples and a 10,000-sample burn-in. Those raw traces are not included in the ordinary GitHub repository snapshot; regenerate the two trace sets with the documented MCMC sweep configurations (or obtain the trace files separately) and place them at the documented paths before running this command. The script has fixed input/output paths and does not accept command-line arguments.
 
 The resulting summaries are stored under:
 
@@ -128,6 +149,16 @@ data/phase_gap/ess_recomputed/
 ```
 
 **Note:** This script computes ESS statistics. It does not calculate the split-\hat{R} statistics reported in the paper.
+
+### 3.9 Topology-paired split-merge inference
+
+The paper's split-minus-merge table is reproducible from the released topology-paired CSV; it does not require raw MCMC traces. Run:
+
+```bash
+python scripts/test_split_merge_paired.py
+```
+
+The script uses 200,000 percentile-bootstrap resamples with seed `20261127`, exact two-sided sign tests, and Holm adjustment across the three branching conditions. It writes `data/phase_gap/splitmerge_paired_significance.csv`.
 
 ## 4. Experimental Configurations
 
@@ -177,14 +208,14 @@ Where a dedicated reproduction script is not available for a reported statistic,
 
 The MCMC experiments use multiple chains and topology configurations.
 
-The stored traces are located under:
+The ESS recomputation script expects 90 trace files for each chain at the following paths. These raw `.npz` files are excluded from the ordinary repository release. Regenerate them with the documented MCMC sweep configurations or obtain them separately:
 
 ```text
 data/phase_gap/ess_audit_chain1/traces/
 data/phase_gap/ess_audit_chain2/traces/
 ```
 
-ESS summaries can be recomputed using:
+After placing the traces at those paths, ESS summaries can be recomputed using:
 
 ```bash
 python scripts/recompute_ess_from_traces.py
@@ -192,7 +223,7 @@ python scripts/recompute_ess_from_traces.py
 
 The partition-level split-\hat{R} values reported in the paper were calculated using rank-normalized and folded split-\hat{R} diagnostics.
 
-The ESS recalculation script should not be interpreted as an implementation of the split-\hat{R} calculation.
+The ESS recalculation script should not be interpreted as an implementation of the split-\hat{R} calculation. The raw traces used for the split-\hat{R} diagnostics are also not included in the ordinary GitHub snapshot; the reported diagnostic values are manuscript results, and the underlying traces must be regenerated or supplied separately to independently recompute them.
 
 ## 8. Release and Archival Policy
 
@@ -203,7 +234,7 @@ The release file selection is documented in:
 
 These files distinguish materials included directly in the release from files designated for separate archival handling.
 
-Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest.
+Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle is distributed separately, while raw MCMC traces are excluded from the ordinary GitHub snapshot and must be regenerated or supplied separately.
 
 The repository preserves selected experimental outputs so that readers can inspect the reported results without rerunning every computational experiment.
 

@@ -11,7 +11,7 @@ The repository contains the code and selected outputs needed to understand and r
 | `tab:complete-graph-state-counts` | Analytical counting argument in the paper | No separate experiment script is required. |
 | `tab:five-node-enumeration` | `audit_meek_exact_5nodes.py`; `audit_identifiability_preprocess_all_mecs.py` | Exact five-node enumeration and preprocessing validation outputs. |
 | `tab:dp-oracle` | `verify_pair_direction_support_dp.py`; `verify_chordal_peo_support.py`; `verify_all_peo_global_extensions.py` | Theorem and oracle verification outputs. |
-| `tab:cpdag-preprocessing-validation` | `audit_identifiability_preprocess_all_mecs.py`; `scripts/test_identifiability_preprocess.py` | CPDAG preprocessing validation results. |
+| `tab:cpdag-preprocessing-validation` | `audit_identifiability_preprocess_all_mecs.py` | CPDAG preprocessing validation results. |
 | `tab:all-mec-role` | `scripts/analyze_full_mec_functional_identifiability.py` | Full-MEC node-role and partition-identifiability analysis. |
 | `tab:connected-mec` | `scripts/analyze_full_mec_functional_identifiability.py` | Connected-MEC analysis results. |
 | `tab:joint-support-convexity` | `scripts/joint_support_structure_experiment.py` | `data/joint_support_structure_experiment/aggregate_counts.csv`; `manifest.json`; `minimal_counterexamples.csv`; `nonadjacent_monotonicity_exceptions.csv` |
@@ -37,6 +37,14 @@ The joint-support experiment enumerates connected labeled chordal graphs for ord
 
 The benchmark scripts compare the dynamic-programming implementation with recursive PEO enumeration and, where applicable, additional baseline procedures. Some baseline runs are subject to explicit enumeration caps. A capped run should be interpreted as a resource-limit outcome rather than as a completed runtime measurement.
 
+### Stage 12 correctness audit (paper subsection `subsec:stage12-validation`)
+
+The Stage 12 audit is a correctness validation, not a performance benchmark. Its scripts are `stage11_baseline_bundle/run_stage12_full_support_audit.py`, `stage11_baseline_bundle/run_stage12_dp_oracle_support_audit.py`, and `stage11_baseline_bundle/audit_chandran_cliquetree_stage12.py`. The detailed result files are distributed in the companion Stage 12 archive under `stage11_baseline_bundle/data/algorithm_benchmark_stage12/`.
+
+The reconciled DP-oracle audit contains 68 unique graph keys: 52 `SUPPORT_EXACT` and 16 `INCOMPLETE`. Two existing `n=14`, `k=3` keys (seeds `20261201` and `20261202`) were rerun with a four-million PEO cap. Both generators completed all 91 unordered pairs for each key, with zero missing support, invalid PEOs, or mismatches. These are reruns of existing keys, not new graph samples. The original capped attempts remain in the append-only audit log.
+
+For those two reruns, the recorded PEO counts (old generator; clique-tree generator) were 3,518,281 and 3,942,793 for seed `20261201`, and 2,327,819 and 2,249,269 for seed `20261202`. The other 16 incomplete instances remain incomplete and must not be counted as exact validations. The separate Chandran performance benchmark on the 15 `n=14` instances reached its two-million PEO cap on all 15 runs; those capped times are not completed runtime measurements.
+
 ## 3. UAV experiments and partition identifiability
 
 | Paper table | Code / experiment | Relevant outputs |
@@ -59,12 +67,12 @@ The partition-instability decomposition includes both within-topology and cross-
 |---|---|---|
 | `tab:ess-topology` | `scripts/recompute_ess_from_traces.py` | `data/phase_gap/ess_recomputed/topology_ess.csv`; `ess_summary.csv` |
 | `tab:ess-node` | `scripts/recompute_ess_from_traces.py`; `scripts/audit_ess_node_identity.py` | `data/phase_gap/ess_recomputed/node_ess.csv` |
-| `tab:partition-rhat` | Computed from the two independent chain outputs using rank-normalized and folded split-\(\widehat R\) diagnostics | Raw chain traces under `data/phase_gap/ess_audit_chain1/traces/` and `data/phase_gap/ess_audit_chain2/traces/` |
-| `tab:split-merge-paired` | `scripts/analyze_split_merge.py`; `scripts/test_split_merge_significance.py` | `splitmerge_topology_paired_90.csv`; `splitmerge_significance_21tests.csv` |
+| `tab:partition-rhat` | Computed from the two independent chain outputs using rank-normalized and folded split-\(\widehat R\) diagnostics | Raw chain traces are not included in the ordinary repository snapshot. The two 90-file trace directories (`data/phase_gap/ess_audit_chain1/traces/` and `data/phase_gap/ess_audit_chain2/traces/`) are excluded from this repository snapshot and must be regenerated from the documented MCMC sweep configurations or supplied separately. |
+| `tab:split-merge-paired` | `scripts/test_split_merge_paired.py` (uses the stored topology-paired data) | `data/phase_gap/splitmerge_topology_paired_90.csv`; regenerated output: `data/phase_gap/splitmerge_paired_significance.csv`. The script reproduces the three branching-level paired differences, 200,000-resample percentile bootstrap intervals, exact two-sided sign tests, and Holm adjustment. |
 
 The ESS recomputation script is used for effective sample size summaries. It should not be interpreted as the implementation of the split-\(\widehat R\) calculation. The latter is based on the two-chain samples and the rank-normalized and folded diagnostic.
 
-Raw MCMC traces are retained separately from the compact result tables. They can be regenerated by rerunning the corresponding sweep configurations.
+Raw MCMC traces are excluded from the ordinary repository snapshot and should be distributed through the companion trace archive. They can also be regenerated by rerunning the corresponding sweep configurations, although this is a full MCMC experiment rather than a lightweight post-processing step.
 
 ## 5. Reproducing the experiments
 
