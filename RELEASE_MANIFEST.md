@@ -162,6 +162,24 @@ do not establish a completed-run speedup over the DP method. This
 performance benchmark must not be conflated with the DP-oracle support
 correctness audit or its two successful four-million-cap reruns.
 
+
+#### Stage 12 companion ZIP — GitHub Release asset
+
+The separate archive `identifiability-stage12-audit-results-52exact-16incomplete.zip`
+is the required Stage 12 correctness-audit Release asset. It is distinct from
+the V29 MCMC/ESS companion dataset archived on Zenodo.
+
+- File size: 137,961 bytes
+- SHA-256: `7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8`
+- ZIP integrity: verified; 16 entries
+
+The checksum above was computed from the approved Library copy of the ZIP.
+Before uploading, verify that the local upload copy has this exact SHA-256.
+The asset may be uploaded to a GitHub Release while the repository remains
+Private; it will remain inaccessible to the public until repository visibility
+is changed. After upload, verify the Release asset listing and download
+integrity. Do not substitute the V29 Zenodo archive for this ZIP.
+
 ### 4.6 UAV scale-up benchmarks
 
 Two distinct experiments are retained:
