@@ -13,7 +13,7 @@ This record documents the completed, read-only checks of the MCMC/ESS evidence a
 
 ### 1. Exact-uniformity comparison on four vertices — PASS
 
-The production MCMC sampler was compared with exact enumeration on the (n=4) test instance family:
+The production MCMC sampler was compared with exact enumeration on the n=4 test instance family:
 
 - 543 DAGs and 185 Markov-equivalence classes.
 - Burn-in: 5,000; retained samples per MEC: 20,000.
@@ -23,7 +23,7 @@ The production MCMC sampler was compared with exact enumeration on the (n=4) tes
 - Exact mean Gap: 0.3795580110; MCMC estimated mean Gap: 0.3795213398.
 - Mean absolute Gap error: 0.00386546; RMSE: 0.00552641; maximum absolute error: 0.02475.
 
-The production sampler stayed within each MEC and met the stated (n=4) uniformity tolerance. This is a finite test at (n=4), not a proof of mixing or convergence for arbitrary graph sizes.
+The production sampler stayed within each MEC and met the stated n=4 uniformity tolerance. This is a finite test at n=4, not a proof of mixing or convergence for arbitrary graph sizes.
 
 ### 2. Node-identity and trace-algebra audit — PASS
 
@@ -33,11 +33,7 @@ The read-only audit checked both chains:
 - 720 constant node traces per chain were identified as terminal-role nodes (IDs 28–35).
 - 90 topologies per chain were checked; the decomposition was exact for all 90.
 - The trace relations `coord = 6 * relay` and `term = 0` held.
-- The topology-level identity
-  [
-  \mathrm{Gap}=(2n_c/n)\,\mathrm{coord}=(2n_r/n)\,\mathrm{relay}
-  ]
-  held for all checked topologies.
+- The topology-level identity `Gap = (2 n_c / n) * coord = (2 n_r / n) * relay` held for all checked topologies.
 - Across both chains, 6,480 node-chain traces comprised 5,040 nonconstant traces and 1,440 constant terminal traces; all 180 topology terminal traces were zero.
 
 An initial audit-script formula incorrectly compared Gap with a single weighted component and reported a false mismatch. The formula was corrected to the full identity above; the corrected read-only audit passed. This was an audit-script correction, not a change to the manuscript or raw data.
@@ -63,9 +59,9 @@ The final protocol audit checked 180 trace files and confirmed:
 - Burn-in: 10,000.
 - Retained draws: 50,000 per trace.
 - Paired topology metadata and run settings matched.
-- Recomputed rank-normalized/folded split-\hat{R} summaries matched every reported V29 summary.
+- Recomputed rank-normalized/folded split-R-hat summaries matched every reported V29 summary.
 
-| Branching | Median max-\hat{R} | P90 max-\hat{R} | Maximum | Count above 1.01 |
+| Branching | Median max R-hat | P90 max R-hat | Maximum | Count above 1.01 |
 |---:|---:|---:|---:|---:|
 | 1 | 1.00199 | 1.00608 | 1.00783 | 0 |
 | 2 | 1.00372 | 1.01196 | 1.01503 | 5 |
@@ -83,7 +79,7 @@ Activate the project environment:
 source /home/tianzhang/yolo_env/bin/activate
 ```
 
-Run the (n=4) exact-uniformity test from the repository root:
+Run the n=4 exact-uniformity test from the repository root:
 
 ```bash
 export PYTHONPATH="$PWD${PYTHONPATH:+:$PYTHONPATH}"
@@ -103,7 +99,7 @@ The node-identity/trace-algebra audit was also run read-only against the same ar
 
 ## Scope and limitations
 
-- These are empirical reproducibility checks of the recorded (n=4) comparison and the archived two-chain trace data. They do not establish finite-run convergence for all MECs, all graph sizes, or all parameter settings.
+- These are empirical reproducibility checks of the recorded n=4 comparison and the archived two-chain trace data. They do not establish finite-run convergence for all MECs, all graph sizes, or all parameter settings.
 - The R-hat results concern the monitored partition trace only; they do not certify full-MEC convergence.
 - The audit did not modify manuscript V29, raw experimental data, or the main branch.
 - The manuscript source is identified here by its filename and SHA-256; this repository audit record does not itself archive or replace the manuscript source/PDF.
