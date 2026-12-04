@@ -71,31 +71,33 @@ The exceedances are retained and reported as observed; they were not filtered ou
 
 ## Reproduction entry points
 
-The following commands describe the local audit workflow. The trace data are expected under the repository's `data/phase_gap` tree; the audit scripts are in the audit branch.
+The commands below are run from the repository root with the audit-branch
+scripts available in `scripts/`. The archived trace inputs must also be
+present under `data/phase_gap/`; they are not included in the ordinary
+GitHub source snapshot.
 
-Activate the project environment:
-
-```bash
-source /home/tianzhang/yolo_env/bin/activate
-```
-
-Run the n=4 exact-uniformity test from the repository root:
+Activate the project environment as appropriate for the local installation,
+then run the n=4 exact-uniformity test:
 
 ```bash
 export PYTHONPATH="$PWD${PYTHONPATH:+:$PYTHONPATH}"
 python uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
 ```
 
-For audits that read the archived traces while importing the audit-branch scripts, run from the data-owning repository root and point `PYTHONPATH` at the audit worktree:
+Run the three read-only archived-trace audits:
 
 ```bash
-cd /home/tianzhang/UAVsRecognizability
-export PYTHONPATH="/home/tianzhang/UAVsRecognizability-audit-2026-12-04${PYTHONPATH:+:$PYTHONPATH}"
-python /home/tianzhang/UAVsRecognizability-audit-2026-12-04/scripts/audit_ess_recomputation.py
-python /home/tianzhang/UAVsRecognizability-audit-2026-12-04/scripts/audit_mcmc_chain_protocol.py
+python scripts/audit_ess_node_identity.py
+python scripts/audit_ess_recomputation.py
+python scripts/audit_mcmc_chain_protocol.py
 ```
 
-The node-identity/trace-algebra audit was also run read-only against the same archived trace tree. The commands above are environment-specific paths from the audited machine; adapt only the paths when reproducing elsewhere, not the audit inputs or expected manuscript baseline.
+The node-identity audit requires the archived per-chain node Parquet files
+and recomputed ESS node table. The ESS-recomputation and chain-protocol
+audits require the two 90-file trace sets described above. The commands
+assume those inputs are placed at the paths expected by the scripts; adapt
+the environment and data locations when reproducing elsewhere, but do not
+change the audited inputs or manuscript baseline.
 
 ## Scope and limitations
 
