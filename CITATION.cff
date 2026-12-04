@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software or its associated research materials, please cite this repository."
+title: "Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence"
+authors:
+  - family-names: Zhang
+    given-names: Tian
+type: software
+repository-code: "https://github.com/T98764321/identifiability-node-attributes"
