@@ -3,6 +3,10 @@
   "status": "provisional_whitelist_includes_v29_mcmc_ess_audit_no_files_moved",
   "direct_include": [
     {
+      "path": ".github/workflows/reproducibility-smoke.yml",
+      "bytes": 847
+    },
+    {
       "path": ".gitignore",
       "bytes": 654
     },
