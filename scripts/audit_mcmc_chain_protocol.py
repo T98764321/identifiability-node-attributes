@@ -46,13 +46,15 @@ def rank_normalize(values):
     # Average one-based rank for each distinct value.
     average_ranks = np.cumsum(counts) - (counts - 1) / 2.0
     ranks = average_ranks[inverse]
-    probabilities = (ranks - 3.0 / 8.0) / (flat.size + 1.0 / 4.0)
-    z = np.fromiter(
-        (NORMAL.inv_cdf(float(p)) for p in probabilities),
+    unique_probabilities = (
+        average_ranks - 3.0 / 8.0
+    ) / (flat.size + 1.0 / 4.0)
+    unique_z = np.fromiter(
+        (NORMAL.inv_cdf(float(p)) for p in unique_probabilities),
         dtype=np.float64,
-        count=flat.size,
+        count=len(unique_probabilities),
     )
-    return z.reshape(values.shape)
+    return unique_z[inverse].reshape(values.shape)
 
 
 def classical_rhat(split_chains):
