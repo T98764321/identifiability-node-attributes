@@ -231,6 +231,24 @@ reproduced from `data/phase_gap/splitmerge_topology_paired_90.csv` by
 percentile-bootstrap resamples (seed 20261127), exact two-sided sign tests,
 and Holm adjustment across the three branching conditions.
 
+### 5.2.1 V29 MCMC/ESS reproducibility audit
+
+The V29 MCMC/ESS audit report is distributed at
+`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`.
+The read-only verification entry points are:
+
+- `scripts/audit_ess_node_identity.py`
+- `scripts/audit_ess_recomputation.py`
+- `scripts/audit_mcmc_chain_protocol.py`
+
+The report records the n=4 exact-uniformity comparison, node-identity and
+trace-algebra checks, independent ESS recomputation, and paired-chain
+protocol/R-hat verification, together with the limitations of each check.
+These report and script files are part of the direct reproducibility release,
+not disposable development logs. The raw MCMC trace inputs remain separately
+managed large generated data and must be distributed as a companion data
+asset or regenerated from the documented sweep configurations.
+
 ### 5.3 Expanded 40-topology exact analysis
 
 Configuration:
@@ -275,13 +293,14 @@ topology-level data. They should not both be committed by default.
 
 ## 6. Result publication policy
 
-The repository should include:
+The repository and its formal release should include:
 
 - compact result summaries;
 - experiment manifests and configuration files;
 - the result tables needed to reproduce the manuscript;
 - selected detailed validation records where they are needed to verify
-  correctness claims.
+  correctness claims;
+- the V29 MCMC/ESS audit report and its read-only verification scripts.
 
 Large raw data, MCMC traces, and duplicate representations may be distributed
 through a separate archive or release asset.
