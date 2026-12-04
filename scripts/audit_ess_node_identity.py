@@ -5,6 +5,16 @@ import pandas as pd
 ROOT = Path("data/phase_gap")
 
 all_node_results = []
+EXPECTED_TOPOLOGIES_PER_CHAIN = 90
+EXPECTED_NODE_ROWS_PER_CHAIN = 90 * 36
+EXPECTED_CONSTANT_NODE_IDS = set(range(28, 36))
+TOL = 1e-12
+
+
+def require(condition, message):
+    if not condition:
+        raise AssertionError(message)
+
 
 print("=" * 72)
 print("1. NODE PARQUET SCHEMA")
@@ -68,10 +78,26 @@ for chain in ("chain1", "chain2"):
             f"{chain} node parquet; examples: {examples}"
         )
 
+    require(len(ess_nodes) == EXPECTED_NODE_ROWS_PER_CHAIN,
+            f"{chain}: expected {EXPECTED_NODE_ROWS_PER_CHAIN} ESS rows, "
+            f"found {len(ess_nodes)}")
+    require(len(merged) == EXPECTED_NODE_ROWS_PER_CHAIN,
+            f"{chain}: merge produced {len(merged)} rows")
+    require(merged[["branching", "topology_id", "node_id"]].drop_duplicates().shape[0]
+            == EXPECTED_NODE_ROWS_PER_CHAIN,
+            f"{chain}: duplicate ESS node keys")
     print(f"{chain}: matched {len(merged)} / {len(ess_nodes)} ESS node rows")
     merged = merged.drop(columns="_merge_status")
 
     constant = merged[merged["constant_trace"]].copy()
+    require(len(constant) == EXPECTED_TOPOLOGIES_PER_CHAIN * 8,
+            f"{chain}: expected 720 constant node rows, found {len(constant)}")
+    for key, group in merged.groupby(["branching", "topology_id"]):
+        require(len(group) == 36, f"{chain}: {key} has {len(group)} node rows")
+        constant_ids = set(group.loc[group["constant_trace"], "node_id"].astype(int))
+        require(constant_ids == EXPECTED_CONSTANT_NODE_IDS,
+                f"{chain}: {key} constant node IDs {sorted(constant_ids)} "
+                f"!= {sorted(EXPECTED_CONSTANT_NODE_IDS)}")
 
     print(f"\n{chain}:")
     print("constant node rows:", len(constant))
@@ -81,12 +107,25 @@ for chain in ("chain1", "chain2"):
         ids = sorted(group["node_id"].unique().tolist())
         print(f"  branching={branching}: {ids}")
 
-    role_cols = [
-        c for c in constant.columns
-        if "role" in c.lower()
-    ]
+    role_cols = [c for c in merged.columns if "role" in c.lower()]
+    require(role_cols, f"{chain}: no role column found in node parquet")
+    terminal_role_cols = []
+    for col in role_cols:
+        values = merged[col].astype("string").str.lower()
+        if values.str.contains("term", na=False).any():
+            terminal_role_cols.append(col)
+    require(terminal_role_cols,
+            f"{chain}: no role column contains a terminal-role label")
+    for col in terminal_role_cols:
+        values = merged[col].astype("string").str.lower()
+        terminal_mask = values.str.contains("term", na=False)
+        constant_mask = merged["constant_trace"].astype(bool)
+        require((terminal_mask == constant_mask).all(),
+                f"{chain}: constant traces do not coincide exactly with "
+                f"terminal-role nodes in {col}")
 
     print("Role-related columns:", role_cols)
+    print("Terminal-role columns verified:", terminal_role_cols)
 
     for col in role_cols:
         print(f"\n{col} among constant nodes:")
@@ -111,6 +150,7 @@ for chain in ("chain1", "chain2"):
     exact_gap_coord = 0
     exact_gap_relay = 0
     exact_term_zero = 0
+    exact_coord_relay = 0
     count = 0
 
     for path in sorted(trace_dir.glob("*.npz")):
@@ -164,7 +204,10 @@ for chain in ("chain1", "chain2"):
             exact_gap_relay += int(np.allclose(
                 gap, (2 * nr / n) * relay, atol=1e-12
             ))
-            exact_term_zero += int(np.allclose(term, 0.0, atol=1e-12))
+            exact_term_zero += int(np.allclose(term, 0.0, atol=TOL, rtol=0))
+            exact_coord_relay += int(np.allclose(
+                coord, (nr / nc) * relay, atol=TOL, rtol=0
+            ))
             count += 1
 
     print(f"\n{chain}:")
