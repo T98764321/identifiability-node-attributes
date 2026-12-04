@@ -7,18 +7,6 @@
       "bytes": 654
     },
     {
-      "path": "PAPER_RESULT_MAPPING.md",
-      "bytes": 11846
-    },
-    {
-      "path": "README.md",
-      "bytes": 10625
-    },
-    {
-      "path": "RELEASE_MANIFEST.md",
-      "bytes": 10841
-    },
-    {
       "path": "audit_identifiability_preprocess_all_mecs.py",
       "bytes": 7910
     },
@@ -27,20 +15,24 @@
       "bytes": 4070
     },
     {
-      "path": "configs/phase_gap_longchain.yaml",
-      "bytes": 321
-    },
-    {
-      "path": "configs/phase_gap_longchain_rep2.yaml",
-      "bytes": 227
+      "path": "CITATION.cff",
+      "bytes": 377
     },
     {
       "path": "configs/phase_gap_longchain_rep2_systemB.yaml",
       "bytes": 294
     },
     {
+      "path": "configs/phase_gap_longchain_rep2.yaml",
+      "bytes": 227
+    },
+    {
       "path": "configs/phase_gap_longchain_systemB.yaml",
       "bytes": 388
+    },
+    {
+      "path": "configs/phase_gap_longchain.yaml",
+      "bytes": 321
     },
     {
       "path": "configs/phase_gap_scaleup.yaml",
@@ -49,14 +41,6 @@
     {
       "path": "configs/phase_gap_terminal_mild_heterogeneous.yaml",
       "bytes": 285
-    },
-    {
-      "path": "data/algorithm_benchmark/peo_dp_component_benchmark.csv",
-      "bytes": 75446
-    },
-    {
-      "path": "data/algorithm_benchmark/peo_dp_pair_support_benchmark.csv",
-      "bytes": 817018
     },
     {
       "path": "data/algorithm_benchmark_stage11/adversarial_chordal_timing/adversarial_chordal_grouped_summary.csv",
@@ -181,6 +165,14 @@
     {
       "path": "data/algorithm_benchmark_stage11/stage11c_memory_star/adversarial_chordal_summary.csv",
       "bytes": 825
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_component_benchmark.csv",
+      "bytes": 75446
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_pair_support_benchmark.csv",
+      "bytes": 817018
     },
     {
       "path": "data/exact_identifiability/mcmc_exact_alignment/all_chains_node_alignment.csv",
@@ -439,6 +431,18 @@
       "bytes": 1057
     },
     {
+      "path": "PAPER_RESULT_MAPPING.md",
+      "bytes": 11846
+    },
+    {
+      "path": "README.md",
+      "bytes": 10625
+    },
+    {
+      "path": "RELEASE_MANIFEST.md",
+      "bytes": 10841
+    },
+    {
       "path": "requirements.txt",
       "bytes": 104
     },
@@ -467,20 +471,20 @@
       "bytes": 9706
     },
     {
-      "path": "scripts/audit_systemAB_x_distribution.py",
-      "bytes": 1712
+      "path": "scripts/audit_systemA_B_mcmc_extensions_corrected.py",
+      "bytes": 2716
     },
     {
       "path": "scripts/audit_systemA_B_mcmc_extensions.py",
       "bytes": 3896
     },
     {
-      "path": "scripts/audit_systemA_B_mcmc_extensions_corrected.py",
-      "bytes": 2716
-    },
-    {
       "path": "scripts/audit_systemA_B_role_difference.py",
       "bytes": 2711
+    },
+    {
+      "path": "scripts/audit_systemAB_x_distribution.py",
+      "bytes": 1712
     },
     {
       "path": "scripts/audit_uav_scaleup_topology_diversity.py",
@@ -547,10 +551,6 @@
       "bytes": 8670
     },
     {
-      "path": "stage11_baseline_bundle/README_stage11_baselines.md",
-      "bytes": 3413
-    },
-    {
       "path": "stage11_baseline_bundle/audit_chandran_cliquetree_stage12.py",
       "bytes": 3234
     },
@@ -571,16 +571,12 @@
       "bytes": 21893
     },
     {
-      "path": "stage11_baseline_bundle/chandran_peo.py",
-      "bytes": 6060
-    },
-    {
       "path": "stage11_baseline_bundle/chandran_peo_cliquetree.py",
       "bytes": 7024
     },
     {
-      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/README.md",
-      "bytes": 935
+      "path": "stage11_baseline_bundle/chandran_peo.py",
+      "bytes": 6060
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/aggregate.csv",
@@ -615,6 +611,10 @@
       "bytes": 36222
     },
     {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/README.md",
+      "bytes": 935
+    },
+    {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run_summary.csv",
       "bytes": 14362
     },
@@ -625,6 +625,10 @@
     {
       "path": "stage11_baseline_bundle/merge_chandran_cross_size.py",
       "bytes": 4301
+    },
+    {
+      "path": "stage11_baseline_bundle/README_stage11_baselines.md",
+      "bytes": 3413
     },
     {
       "path": "stage11_baseline_bundle/run_stage12_dp_oracle_support_audit.py",
