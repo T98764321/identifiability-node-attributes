@@ -249,11 +249,11 @@ not disposable development logs. The raw MCMC trace inputs are maintained as
 a separate companion dataset, not as part of the ordinary source snapshot.
 
 The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 NPZ trace files (90 per chain)
-and two `nodes.parquet` files. Its size is 5403204 bytes and its
-SHA256 is `346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f`. It is licensed under CC BY 4.0. The archive
-has passed its integrity and per-file checksum checks (185 checksum entries).
-It has been prepared but has not yet been deposited or published; no DOI has
-been assigned. Until it is deposited, the traces can be regenerated from the
+and two `nodes.parquet` files. Its size is 5366467 bytes and its
+SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
+has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
+A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. The dataset has not yet been published, and no public download URL is available.
+The dataset is not part of the ordinary GitHub source snapshot. Until publication, the traces can be regenerated from the
 documented sweep configurations.
 
 ### 5.3 Expanded 40-topology exact analysis

@@ -1343,6 +1343,6 @@
   "missing_expected_paths": [],
   "release_notes": [
     "The V29 MCMC/ESS audit report and all three read-only audit scripts are included in direct_include.",
-    "Raw MCMC traces are excluded from the source snapshot. The companion dataset V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0) has been assembled and checksum-verified (SHA256 346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f) but is not yet deposited or published; no DOI is available."
+    "Raw MCMC traces are excluded from the source snapshot. The companion dataset V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0; 5,366,467 bytes; SHA256 cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31) has passed independent extraction and all 185 per-file checksum checks. A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published."
   ]
 }
