@@ -29,4 +29,6 @@ jobs:
       - name: Compile project Python sources
         run: python -m compileall -q uavrec scripts
       - name: Run exact n=4 production-sampler check
-        run: python uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
+        env:
+          PYTHONPATH: .
+        run: python -u uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
