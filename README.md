@@ -1,6 +1,6 @@
 # Identifiability of Node Attributes and Unlabeled Functional Partitions
 
-This repository accompanies the paper *Identifiability of Node Attributes and Unlabeled Functional Partitions*. It contains the implementation, experiment scripts, configurations, and selected experimental results used in the paper.
+This repository accompanies the paper *Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence*. It contains the implementation, experiment scripts, configurations, and selected experimental results used in the paper.
 
 The repository is intended to support verification of the theoretical results and reproduction of the computational experiments reported in the paper.
 
@@ -242,5 +242,5 @@ The repository preserves selected experimental outputs so that readers can inspe
 
 This repository accompanies the paper:
 
-*Identifiability of Node Attributes and Unlabeled Functional Partitions*
+*Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence*
 

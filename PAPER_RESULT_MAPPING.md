@@ -1,6 +1,6 @@
 # Paper-to-Code and Result Mapping
 
-This document maps the tables in **“Identifiability of Node Attributes and Unlabeled Functional Partitions”** to the corresponding implementation, experiment scripts, configuration files, and selected result files.
+This document maps the tables in **“Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence”** to the corresponding implementation, experiment scripts, configuration files, and selected result files.
 
 The repository contains the code and selected outputs needed to understand and reproduce the experiments. Not every intermediate file or raw trace is included in the release. When a result is generated from a larger experiment, the relevant reproduction script and configuration are provided instead.
 
@@ -136,4 +136,4 @@ The mapping above identifies the principal provenance of each paper table. It do
 
 ## 7. Scope
 
-This repository accompanies **“Identifiability of Node Attributes and Unlabeled Functional Partitions”** only. 
+This repository accompanies **“Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence”** only.

@@ -1,5 +1,5 @@
 {
-  "paper": "Identifiability of Node Attributes and Unlabeled Functional Partitions",
+  "paper": "Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence",
   "status": "provisional_whitelist_no_files_moved",
   "direct_include": [
     {
@@ -8,15 +8,15 @@
     },
     {
       "path": "PAPER_RESULT_MAPPING.md",
-      "bytes": 11797
+      "bytes": 11846
     },
     {
       "path": "README.md",
-      "bytes": 10575
+      "bytes": 10625
     },
     {
       "path": "RELEASE_MANIFEST.md",
-      "bytes": 10816
+      "bytes": 10841
     },
     {
       "path": "audit_identifiability_preprocess_all_mecs.py",

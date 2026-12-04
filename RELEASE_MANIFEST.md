@@ -2,7 +2,7 @@
 
 ## Paper
 
-Identifiability of Node Attributes and Unlabeled Functional Partitions
+Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence
 
 The repository contains the implementation, experiment drivers, verification
 routines, configurations, and selected outputs associated with the paper.
