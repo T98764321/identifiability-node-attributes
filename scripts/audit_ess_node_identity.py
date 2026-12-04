@@ -105,10 +105,12 @@ for chain in ("chain1", "chain2"):
     max_gap_coord_error = 0.0
     max_gap_relay_error = 0.0
     max_coord_relay_relation_error = 0.0
+    max_term_abs = 0.0
 
     exact_decomp = 0
     exact_gap_coord = 0
     exact_gap_relay = 0
+    exact_term_zero = 0
     count = 0
 
     for path in sorted(trace_dir.glob("*.npz")):
@@ -127,15 +129,25 @@ for chain in ("chain1", "chain2"):
                 nc * coord + nr * relay + nt * term
             ) / n
 
-            e1 = float(np.max(np.abs(gap - reconstructed)))
-            e2 = float(np.max(np.abs(gap - (nc / n) * coord)))
-            e3 = float(np.max(np.abs(gap - (nr / n) * relay)))
+            if n <= 0 or nc <= 0:
+                raise RuntimeError(f"Invalid role counts in {path}: "
+                                   f"n_coord={nc}, n_relay={nr}, n_term={nt}")
 
-            # If coord and relay traces are affine-related,
-            # this residual should be zero.
+            e1 = float(np.max(np.abs(gap - reconstructed)))
+
+            # Under term == 0 and coord == (nr/nc) * relay, the
+            # complete weighted decomposition reduces to these two
+            # proportionality identities.  The old checks omitted the
+            # contribution of the other nonzero role and were incorrect.
+            e2 = float(np.max(np.abs(gap - (2 * nc / n) * coord)))
+            e3 = float(np.max(np.abs(gap - (2 * nr / n) * relay)))
+
+            # If coord and relay traces are proportional, this residual
+            # should be zero.
             e4 = float(np.max(np.abs(
                 coord - (nr / nc) * relay
-            ))) if nc > 0 else np.nan
+            )))
+            e5 = float(np.max(np.abs(term))
 
             max_decomp_error = max(max_decomp_error, e1)
             max_gap_coord_error = max(max_gap_coord_error, e2)
@@ -143,14 +155,16 @@ for chain in ("chain1", "chain2"):
             max_coord_relay_relation_error = max(
                 max_coord_relay_relation_error, e4
             )
+            max_term_abs = max(max_term_abs, e5)
 
             exact_decomp += int(np.allclose(gap, reconstructed, atol=1e-12))
             exact_gap_coord += int(np.allclose(
-                gap, (nc / n) * coord, atol=1e-12
+                gap, (2 * nc / n) * coord, atol=1e-12
             ))
             exact_gap_relay += int(np.allclose(
-                gap, (nr / n) * relay, atol=1e-12
+                gap, (2 * nr / n) * relay, atol=1e-12
             ))
+            exact_term_zero += int(np.allclose(term, 0.0, atol=1e-12))
             count += 1
 
     print(f"\n{chain}:")
@@ -160,8 +174,10 @@ for chain in ("chain1", "chain2"):
     print("max gap-relay relation error:", max_gap_relay_error)
     print("max coordinate-relay relation error:",
           max_coord_relay_relation_error)
+    print("max absolute TERM trace:", max_term_abs)
     print("exact weighted decomposition:", exact_decomp, "/", count)
-    print("gap proportional to coord:", exact_gap_coord, "/", count)
-    print("gap proportional to relay:", exact_gap_relay, "/", count)
+    print("exact TERM-zero identity:", exact_term_zero, "/", count)
+    print("exact gap = (2*n_coord/n)*coord:", exact_gap_coord, "/", count)
+    print("exact gap = (2*n_relay/n)*relay:", exact_gap_relay, "/", count)
 
 print("\nESS NODE IDENTITY AUDIT COMPLETE")
