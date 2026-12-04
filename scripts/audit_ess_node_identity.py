@@ -52,11 +52,24 @@ for chain in ("chain1", "chain2"):
         right_on=["branching", "topology_id", node_col],
         how="left",
         validate="one_to_one",
+        indicator="_merge_status",
         suffixes=("_ess", "_parquet"),
     )
 
-    if merged.isna().all(axis=1).any():
-        raise RuntimeError("Node ESS rows failed to match node parquet")
+    # ESS columns are populated on the left-hand side even when a node
+    # has no matching parquet row.  Therefore an all-NaN row check is not
+    # a valid join-integrity test; inspect pandas' merge indicator instead.
+    unmatched = merged["_merge_status"] != "both"
+    if unmatched.any():
+        key_cols = ["branching", "topology_id", "node_id"]
+        examples = merged.loc[unmatched, key_cols].head(10).to_dict("records")
+        raise RuntimeError(
+            f"{int(unmatched.sum())} ESS node rows failed to match the "
+            f"{chain} node parquet; examples: {examples}"
+        )
+
+    print(f"{chain}: matched {len(merged)} / {len(ess_nodes)} ESS node rows")
+    merged = merged.drop(columns="_merge_status")
 
     constant = merged[merged["constant_trace"]].copy()
 
