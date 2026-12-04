@@ -1,0 +1,32 @@
+name: Reproducibility smoke checks
+
+on:
+  push:
+    branches:
+      - main
+      - research-audit-fixes-2026-12-04
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  n4-production-mcmc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install minimal test dependency
+        run: python -m pip install --upgrade pip numpy
+      - name: Compile project Python sources
+        run: python -m compileall -q uavrec scripts
+      - name: Run exact n=4 production-sampler check
+        run: python uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
