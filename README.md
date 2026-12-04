@@ -234,7 +234,7 @@ The release file selection is documented in:
 
 These files distinguish materials included directly in the release from files designated for separate archival handling.
 
-Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle is distributed separately, while raw MCMC traces are excluded from the ordinary GitHub snapshot and must be regenerated or supplied separately.
+Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle, `identifiability-stage12-audit-results-52exact-16incomplete.zip`, is distributed separately with SHA256 checksums and is reserved for release as a GitHub Release asset after the paper is formally published. The repository remains private before publication, and no public download link is provided. Raw MCMC traces are excluded from the ordinary GitHub snapshot and must be regenerated or supplied separately.
 
 The repository preserves selected experimental outputs so that readers can inspect the reported results without rerunning every computational experiment.
 

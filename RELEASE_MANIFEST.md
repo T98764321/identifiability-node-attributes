@@ -147,6 +147,13 @@ and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16
 instances are incomplete and must not be described as successful support
 validations. The detailed Stage 12 files are distributed as a companion
 archive, with SHA256 checksums, rather than as ordinary GitHub-tracked files.
+The companion archive is named
+`identifiability-stage12-audit-results-52exact-16incomplete.zip`. It contains
+the merged instance summary, pair-support records, DP-oracle statistics,
+audit logs, archive information, and SHA256 checksums. It is a correctness-
+audit artifact, not a performance-benchmark result bundle. The archive is
+reserved for distribution as a GitHub Release asset after the paper is
+formally published; no public download link is provided before publication.
 
 In the separate Stage 12 n=14 random-k-tree performance benchmark, the
 Chandran runs reached the two-million PEO output cap on all 15 instances.
