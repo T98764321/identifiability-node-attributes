@@ -197,7 +197,7 @@ for chain in ("chain1", "chain2"):
             )
             max_term_abs = max(max_term_abs, e5)
 
-            exact_decomp += int(np.allclose(gap, reconstructed, atol=1e-12))
+            exact_decomp += int(np.allclose(gap, reconstructed, atol=TOL, rtol=0))
             exact_gap_coord += int(np.allclose(
                 gap, (2 * nc / n) * coord, atol=1e-12
             ))
@@ -222,5 +222,24 @@ for chain in ("chain1", "chain2"):
     print("exact TERM-zero identity:", exact_term_zero, "/", count)
     print("exact gap = (2*n_coord/n)*coord:", exact_gap_coord, "/", count)
     print("exact gap = (2*n_relay/n)*relay:", exact_gap_relay, "/", count)
+    print("exact coord = (n_relay/n_coord)*relay:", exact_coord_relay, "/", count)
 
-print("\nESS NODE IDENTITY AUDIT COMPLETE")
+    require(count == EXPECTED_TOPOLOGIES_PER_CHAIN,
+            f"{chain}: expected 90 topologies, checked {count}")
+    require(exact_decomp == count,
+            f"{chain}: weighted decomposition failed for {count-exact_decomp} topologies")
+    require(exact_gap_coord == count,
+            f"{chain}: Gap/COORD identity failed for {count-exact_gap_coord} topologies")
+    require(exact_gap_relay == count,
+            f"{chain}: Gap/RELAY identity failed for {count-exact_gap_relay} topologies")
+    require(exact_coord_relay == count,
+            f"{chain}: COORD/RELAY identity failed for {count-exact_coord_relay} topologies")
+    require(exact_term_zero == count,
+            f"{chain}: TERM-zero identity failed for {count-exact_term_zero} topologies")
+    require(max_decomp_error <= TOL and max_gap_coord_error <= TOL
+            and max_gap_relay_error <= TOL
+            and max_coord_relay_relation_error <= TOL
+            and max_term_abs <= TOL,
+            f"{chain}: one or more trace identity residuals exceed {TOL}")
+
+print("\nESS NODE IDENTITY AUDIT PASS")
