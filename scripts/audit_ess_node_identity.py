@@ -125,13 +125,13 @@ for chain in ("chain1", "chain2"):
             nt = int(z["n_term_orig"])
             n = nc + nr + nt
 
+            if n <= 0 or nc <= 0 or nr <= 0 or nt < 0:
+                raise RuntimeError(f"Invalid role counts in {path}: "
+                                   f"n_coord={nc}, n_relay={nr}, n_term={nt}")
+
             reconstructed = (
                 nc * coord + nr * relay + nt * term
             ) / n
-
-            if n <= 0 or nc <= 0:
-                raise RuntimeError(f"Invalid role counts in {path}: "
-                                   f"n_coord={nc}, n_relay={nr}, n_term={nt}")
 
             e1 = float(np.max(np.abs(gap - reconstructed)))
 
@@ -147,7 +147,7 @@ for chain in ("chain1", "chain2"):
             e4 = float(np.max(np.abs(
                 coord - (nr / nc) * relay
             )))
-            e5 = float(np.max(np.abs(term))
+            e5 = float(np.max(np.abs(term)))
 
             max_decomp_error = max(max_decomp_error, e1)
             max_gap_coord_error = max(max_gap_coord_error, e2)
