@@ -930,7 +930,7 @@
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/audit_log.txt",
-      "bytes": 39383
+      "bytes": 40558
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/dp_oracle_stats.csv",
@@ -938,11 +938,11 @@
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/instance_summary.csv",
-      "bytes": 11867
+      "bytes": 11999
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/pair_supports.csv",
-      "bytes": 1455981
+      "bytes": 1464021
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/full_support_audit/audit_log.txt",
