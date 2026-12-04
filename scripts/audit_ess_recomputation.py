@@ -202,5 +202,5 @@ def main():
     print("Saved per-trace ESS values and summary quantiles match.")
 
 
-if __content__ == "__main__":
+if __name__ == "__main__":
     main()
