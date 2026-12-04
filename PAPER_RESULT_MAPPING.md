@@ -48,7 +48,7 @@ The benchmark scripts compare the dynamic-programming implementation with recurs
 | `tab:uav-exact` | `scripts/run_uav_exact_identifiability.py` | `data/exact_identifiability/uav_exact_identifiability_nodes.csv`; `uav_exact_identifiability_summary.csv`; `uav_exact_identifiability_topologies.csv` |
 | `tab:uav-local-stability` | `scripts/run_uav_exact_identifiability.py`; `scripts/audit_direction_support_oracle.py` | Exact identifiability outputs under `data/exact_identifiability/` |
 | `tab:uav-instability-decomposition` | `scripts/decompose_uav_scaleup_partition_instability.py` | `data/uav_scaleup_partition_decomposition/` |
-| `tab:uav-instability-by-size` | `scripts/decompose_uav_scaleup_partition_instability.py` | `data/uav_scaleup_partition_decomposition/decomposition_by_size.csv` |
+| `tab:uav-instability-by-size` | `scripts/decompose_uav_scaleup_partition_instability.py` | `data/uav_scaleup_partition_decomposition/uav_scaleup_partition_decomposition_by_size.csv` |
 | `tab:uav-within-cross-replication` | `scripts/audit_uav_scaleup_topology_diversity.py`; `scripts/search_uav_partition_positive_controls.py` | Summary outputs under `data/uav_component_replication_10seeds/` |
 
 The partition-instability decomposition includes both within-topology and cross-topology pair comparisons. The full unstable-pair listing is an intermediate, potentially large output; the summarized decomposition files are the relevant artifacts for the reported aggregate results.

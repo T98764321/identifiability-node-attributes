@@ -823,6 +823,138 @@
     {
       "path": "data/uav_scaleup_partition_decomposition/uav_scaleup_partition_unstable_pairs.csv",
       "bytes": 16416828
+    },
+    {
+      "path": "data/algorithm_benchmark_v2/peo_dp_component_benchmark.csv",
+      "bytes": 96517
+    },
+    {
+      "path": "data/algorithm_benchmark_v2/peo_dp_pair_support_benchmark.csv",
+      "bytes": 816542
+    },
+    {
+      "path": "data/algorithm_benchmark_v2/peo_dp_scaling_summary.csv",
+      "bytes": 3138
+    },
+    {
+      "path": "data/algorithm_benchmark_rssfix/peo_dp_component_benchmark.csv",
+      "bytes": 100052
+    },
+    {
+      "path": "data/algorithm_benchmark_rssfix/peo_dp_pair_support_benchmark.csv",
+      "bytes": 816278
+    },
+    {
+      "path": "data/algorithm_benchmark_rssfix/peo_dp_scaling_summary.csv",
+      "bytes": 3142
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_cross_size_n8_n14/combined_grouped_summary.csv",
+      "bytes": 3533
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_cross_size_n8_n14/combined_instance_summary.csv",
+      "bytes": 5014
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_cross_size_n8_n14/combined_pair_checks.csv",
+      "bytes": 53161
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_cross_size_n8_n14/cross_size_summary.csv",
+      "bytes": 621
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n12/chandran_dp_grouped_summary.csv",
+      "bytes": 769
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n12/chandran_dp_pair_checks.csv",
+      "bytes": 6339
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n12/chandran_dp_summary.csv",
+      "bytes": 1323
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n14/chandran_dp_grouped_summary.csv",
+      "bytes": 768
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n14/chandran_dp_pair_checks.csv",
+      "bytes": 8766
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n14/chandran_dp_summary.csv",
+      "bytes": 1326
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n8_n10/chandran_dp_grouped_summary.csv",
+      "bytes": 1663
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n8_n10/chandran_dp_pair_checks.csv",
+      "bytes": 15434
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_formal_n8_n10/chandran_dp_summary.csv",
+      "bytes": 2446
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/cliquetree_correctness_precheck/cliquetree_precheck.csv",
+      "bytes": 8223
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit/audit_log.txt",
+      "bytes": 31979
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit/dp_oracle_stats.csv",
+      "bytes": 141579
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit/instance_summary.csv",
+      "bytes": 10115
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit/pair_supports.csv",
+      "bytes": 1016877
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/audit_log.txt",
+      "bytes": 39383
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/dp_oracle_stats.csv",
+      "bytes": 215947
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/instance_summary.csv",
+      "bytes": 11867
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit_merged/pair_supports.csv",
+      "bytes": 1455981
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/full_support_audit/audit_log.txt",
+      "bytes": 15453
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/full_support_audit/instance_summary.csv",
+      "bytes": 4794
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/full_support_audit/pair_supports.csv",
+      "bytes": 141981
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/random_ktree_n14/random_ktree_chandran_grouped.csv",
+      "bytes": 332
+    },
+    {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage12/random_ktree_n14/random_ktree_chandran_summary.csv",
+      "bytes": 1750
     }
   ],
   "needs_review": [],
@@ -1164,7 +1296,21 @@
     "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_027.npz",
     "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_028.npz",
     "data/phase_gap/ess_audit_chain2/traces/branching_3_topology_029.npz",
-    "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run.log"
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run.log",
+    "data/algorithm_benchmark_stage11/chandran_baseline_run.log",
+    "data/algorithm_benchmark_stage11/smoke/random_ktree_grouped_summary.csv",
+    "data/algorithm_benchmark_stage11/smoke/random_ktree_pair_checks.csv",
+    "data/algorithm_benchmark_stage11/smoke/random_ktree_summary.csv",
+    "data/algorithm_benchmark_stage11/stage11c_large_split/adversarial_chordal_pair_checks.csv",
+    "data/algorithm_benchmark_stage11/stage11c_large_star/adversarial_chordal_pair_checks.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_smoke_n8/chandran_dp_grouped_summary.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_smoke_n8/chandran_dp_pair_checks.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_smoke_n8/chandran_dp_summary.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/audit_log.txt",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/dp_oracle_stats.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/instance_summary.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/pair_supports.csv",
+    "stage11_baseline_bundle/data/algorithm_benchmark_stage12/random_ktree_n14/random_ktree_chandran_pair_checks.csv"
   ],
   "missing_expected_paths": []
 }

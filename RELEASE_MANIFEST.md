@@ -96,9 +96,20 @@ Relevant scripts in `stage11_baseline_bundle/` include:
 - `benchmark_chandran_peo_vs_dp.py`
 - `benchmark_chandran_random_ktree.py`
 - `benchmark_three_way_fixed.py`
+- `merge_chandran_cross_size.py`
+
+The formal Chandran input batches under
+`stage11_baseline_bundle/data/algorithm_benchmark_stage11/`
+are retained separately from the merged cross-size results under
+`stage11_baseline_bundle/data/algorithm_benchmark_stage11/chandran_cross_size_n8_n14/`.
+The formal batches are source inputs to the merge, not duplicate copies;
+both are retained to preserve provenance. Smoke-test outputs are not
+part of the release.
 
 The associated Stage 11 and Stage 13 result directories are retained
-when they correspond to tables reported in the manuscript.
+when they correspond to tables reported in the manuscript. Runs stopped
+at a PEO output cap are resource-limit outcomes, not completed runtime
+measurements.
 
 ### 4.5 Stage 12 correctness validation
 
@@ -106,9 +117,28 @@ Relevant scripts include:
 
 - `stage11_baseline_bundle/run_stage12_full_support_audit.py`
 - `stage11_baseline_bundle/run_stage12_dp_oracle_support_audit.py`
+- `stage11_baseline_bundle/audit_chandran_cliquetree_stage12.py`
 
-These validate support agreement and the relevant initialization/oracle
-components. Their outputs must be distinguished from performance results.
+The retained Stage 12 outputs include:
+
+- `cliquetree_correctness_precheck/`
+- `full_support_audit/`
+- `dp_oracle_support_audit/`
+- `dp_oracle_support_audit_merged/`
+- `random_ktree_n14/`
+
+These outputs validate PEO initialization and support agreement with
+the relevant oracle; they are correctness-validation artifacts and
+must be distinguished from performance results.
+
+The merged DP-oracle audit contains 68 instances: 50 are marked
+`SUPPORT_EXACT` and 18 are marked `INCOMPLETE`. The incomplete instances
+must not be described as successful support validations.
+
+In the Stage 12 n=14 random-k-tree benchmark, the Chandran runs reached
+the PEO output cap on all 15 instances. Their capped times are not
+completed runtime measurements, and the results do not establish a
+completed-run speedup over the DP method.
 
 ### 4.6 UAV scale-up benchmarks
 
