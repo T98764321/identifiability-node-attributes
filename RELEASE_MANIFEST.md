@@ -245,9 +245,16 @@ The report records the n=4 exact-uniformity comparison, node-identity and
 trace-algebra checks, independent ESS recomputation, and paired-chain
 protocol/R-hat verification, together with the limitations of each check.
 These report and script files are part of the direct reproducibility release,
-not disposable development logs. The raw MCMC trace inputs remain separately
-managed large generated data and must be distributed as a companion data
-asset or regenerated from the documented sweep configurations.
+not disposable development logs. The raw MCMC trace inputs are maintained as
+a separate companion dataset, not as part of the ordinary source snapshot.
+
+The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 NPZ trace files (90 per chain)
+and two `nodes.parquet` files. Its size is 5403204 bytes and its
+SHA256 is `346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f`. It is licensed under CC BY 4.0. The archive
+has passed its integrity and per-file checksum checks (185 checksum entries).
+It has been prepared but has not yet been deposited or published; no DOI has
+been assigned. Until it is deposited, the traces can be regenerated from the
+documented sweep configurations.
 
 ### 5.3 Expanded 40-topology exact analysis
 

@@ -243,7 +243,17 @@ Where a dedicated reproduction script is not available for a reported statistic,
 
 The MCMC experiments use multiple chains and topology configurations.
 
-The ESS recomputation script expects 90 trace files for each chain at the following paths. These raw `.npz` files are excluded from the ordinary repository release. Regenerate them with the documented MCMC sweep configurations or obtain them separately:
+The ESS recomputation and paired-chain audit use 90 trace files for each of two independent chains. The raw `.npz` files are excluded from the ordinary GitHub source release and are supplied in a separately prepared companion dataset:
+
+- Archive: `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
+- Contents: 180 `.npz` trace files and 2 `nodes.parquet` files
+- Archive size: 5,403,204 bytes
+- SHA256: `346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f`
+- License: CC BY 4.0
+
+The archive has passed its integrity and per-file checksum checks (185 entries). It has been prepared but has **not yet been deposited or published**; no DOI or public download URL is available yet. Until deposition, the traces can also be regenerated using the documented MCMC sweep configurations.
+
+The expected repository paths after extraction are:
 
 ```text
 data/phase_gap/ess_audit_chain1/traces/
@@ -258,7 +268,7 @@ python scripts/recompute_ess_from_traces.py
 
 The partition-level split-\hat{R} values reported in the paper were calculated using rank-normalized and folded split-\hat{R} diagnostics.
 
-The ESS recalculation script should not be interpreted as an implementation of the split-\hat{R} calculation. The raw traces used for the split-\hat{R} diagnostics are also not included in the ordinary GitHub snapshot; the reported diagnostic values are manuscript results, and the underlying traces must be regenerated or supplied separately to independently recompute them.
+The ESS recalculation script should not be interpreted as an implementation of the split-\hat{R} calculation. The raw traces used for the split-\hat{R} diagnostics are not included in the ordinary GitHub snapshot, but are included in the separately prepared V29 companion dataset described above. That dataset has not yet been deposited or published. Once it is available, the underlying traces can be used to independently recompute the reported diagnostics.
 
 ## 8. Release and Archival Policy
 
@@ -269,7 +279,7 @@ The release file selection is documented in:
 
 These files distinguish materials included directly in the release from files designated for separate archival handling.
 
-Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle, `identifiability-stage12-audit-results-52exact-16incomplete.zip`, is distributed separately with SHA256 checksums and is reserved for release as a GitHub Release asset after the paper is formally published. The repository remains private before publication, and no public download link is provided. Raw MCMC traces are excluded from the ordinary GitHub snapshot and must be regenerated or supplied separately.
+Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle, `identifiability-stage12-audit-results-52exact-16incomplete.zip`, is distributed separately with SHA256 checksums and is reserved for release as a GitHub Release asset after the paper is formally published. The repository remains private before publication, and no public download link is provided. The V29 MCMC companion dataset (`V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`) has been assembled and checksum-verified, but has not yet been deposited or published; its SHA256 is `346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f`. It is not part of the ordinary GitHub source snapshot.
 
 The repository preserves selected experimental outputs so that readers can inspect the reported results without rerunning every computational experiment.
 

@@ -444,11 +444,11 @@
     },
     {
       "path": "README.md",
-      "bytes": 12121
+      "bytes": 12979
     },
     {
       "path": "RELEASE_MANIFEST.md",
-      "bytes": 11770
+      "bytes": 12272
     },
     {
       "path": "requirements.txt",
@@ -540,7 +540,7 @@
     },
     {
       "path": "scripts/recompute_ess_from_traces.py",
-      "bytes": 7077
+      "bytes": 7118
     },
     {
       "path": "scripts/replay_split_merge.py",
@@ -732,7 +732,7 @@
     },
     {
       "path": "uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py",
-      "bytes": 4643
+      "bytes": 5024
     },
     {
       "path": "uavrec/experiments/phase_gap/verify_chain_property.py",
@@ -1343,6 +1343,6 @@
   "missing_expected_paths": [],
   "release_notes": [
     "The V29 MCMC/ESS audit report and all three read-only audit scripts are included in direct_include.",
-    "Raw MCMC trace inputs remain excluded from the ordinary source snapshot and require a separately documented data asset or regeneration."
+    "Raw MCMC traces are excluded from the source snapshot. The companion dataset V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0) has been assembled and checksum-verified (SHA256 346c4777d75ef0f2ae3dbfecb0d570005361f279fdafd0c0a94acfd9a990ce6f) but is not yet deposited or published; no DOI is available."
   ]
 }
