@@ -160,6 +160,41 @@ python scripts/test_split_merge_paired.py
 
 The script uses 200,000 percentile-bootstrap resamples with seed `20261127`, exact two-sided sign tests, and Holm adjustment across the three branching conditions. It writes `data/phase_gap/splitmerge_paired_significance.csv`.
 
+### 3.10 V29 MCMC/ESS reproducibility audit
+
+The V29 MCMC/ESS audit record is available at
+[`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`](docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md).
+It records the n=4 exact-uniformity check, node-identity and trace-algebra
+checks, independent ESS recomputation, and the paired-chain/R-hat audit,
+including the scope limitations of each result.
+
+The production-sampler n=4 check can be run from the repository root:
+
+```bash
+python uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
+```
+
+The archived-trace audits require the corresponding local trace data and
+node Parquet files; those raw MCMC traces are not part of the ordinary
+GitHub snapshot. With those inputs available under `data/phase_gap/`,
+run from the repository root:
+
+```bash
+python scripts/audit_ess_node_identity.py
+python scripts/audit_ess_recomputation.py
+python scripts/audit_mcmc_chain_protocol.py
+```
+
+These commands are read-only audits. The ESS recomputation and chain-protocol
+checks require the two 90-file trace sets described in Section 7. The
+node-identity audit requires the archived per-chain node Parquet files and
+the recomputed ESS node table. The audit report records the exact input
+counts and the results checked against manuscript V29.
+
+The GitHub Actions workflow runs syntax compilation and the n=4
+production-sampler check only. It does not run the archived-trace audits or
+claim to establish convergence for arbitrary graph sizes.
+
 ## 4. Experimental Configurations
 
 The `configs/` directory contains the parameter configurations used in the experiments.
