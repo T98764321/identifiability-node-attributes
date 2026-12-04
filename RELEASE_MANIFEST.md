@@ -162,6 +162,24 @@ do not establish a completed-run speedup over the DP method. This
 performance benchmark must not be conflated with the DP-oracle support
 correctness audit or its two successful four-million-cap reruns.
 
+
+#### Stage 12 companion ZIP — GitHub Release asset
+
+The separate archive `identifiability-stage12-audit-results-52exact-16incomplete.zip`
+is the required Stage 12 correctness-audit Release asset. It is distinct from
+the V29 MCMC/ESS companion dataset archived on Zenodo.
+
+- File size: 137,961 bytes
+- SHA-256: `7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8`
+- ZIP integrity: verified; 16 entries
+
+The checksum above was computed from the approved Library copy of the ZIP.
+Before uploading, verify that the local upload copy has this exact SHA-256.
+The asset may be uploaded to a GitHub Release while the repository remains
+Private; it will remain inaccessible to the public until repository visibility
+is changed. After upload, verify the Release asset listing and download
+integrity. Do not substitute the V29 Zenodo archive for this ZIP.
+
 ### 4.6 UAV scale-up benchmarks
 
 Two distinct experiments are retained:
@@ -231,6 +249,31 @@ reproduced from `data/phase_gap/splitmerge_topology_paired_90.csv` by
 percentile-bootstrap resamples (seed 20261127), exact two-sided sign tests,
 and Holm adjustment across the three branching conditions.
 
+### 5.2.1 V29 MCMC/ESS reproducibility audit
+
+The V29 MCMC/ESS audit report is distributed at
+`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`.
+The read-only verification entry points are:
+
+- `scripts/audit_ess_node_identity.py`
+- `scripts/audit_ess_recomputation.py`
+- `scripts/audit_mcmc_chain_protocol.py`
+
+The report records the n=4 exact-uniformity comparison, node-identity and
+trace-algebra checks, independent ESS recomputation, and paired-chain
+protocol/R-hat verification, together with the limitations of each check.
+These report and script files are part of the direct reproducibility release,
+not disposable development logs. The raw MCMC trace inputs are maintained as
+a separate companion dataset, not as part of the ordinary source snapshot.
+
+The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 NPZ trace files (90 per chain)
+and two `nodes.parquet` files. Its size is 5366467 bytes and its
+SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
+has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
+A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. The dataset has not yet been published, and no public download URL is available.
+The dataset is not part of the ordinary GitHub source snapshot. Until publication, the traces can be regenerated from the
+documented sweep configurations.
+
 ### 5.3 Expanded 40-topology exact analysis
 
 Configuration:
@@ -275,13 +318,14 @@ topology-level data. They should not both be committed by default.
 
 ## 6. Result publication policy
 
-The repository should include:
+The repository and its formal release should include:
 
 - compact result summaries;
 - experiment manifests and configuration files;
 - the result tables needed to reproduce the manuscript;
 - selected detailed validation records where they are needed to verify
-  correctness claims.
+  correctness claims;
+- the V29 MCMC/ESS audit report and its read-only verification scripts.
 
 Large raw data, MCMC traces, and duplicate representations may be distributed
 through a separate archive or release asset.

@@ -164,6 +164,7 @@ for (chain, branching), group in node_df.groupby(
                 "invalid_autocovariance",
                 "non_finite_trace",
                 "insufficient_samples",
+                "ips_no_positive_pairs",
             ]).sum()
         ),
         "ess_mean": float(np.mean(valid)) if len(valid) else np.nan,

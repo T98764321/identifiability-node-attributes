@@ -1,22 +1,14 @@
 {
   "paper": "Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence",
-  "status": "provisional_whitelist_no_files_moved",
+  "status": "provisional_whitelist_includes_v29_mcmc_ess_audit_no_files_moved",
   "direct_include": [
+    {
+      "path": ".github/workflows/reproducibility-smoke.yml",
+      "bytes": 847
+    },
     {
       "path": ".gitignore",
       "bytes": 654
-    },
-    {
-      "path": "PAPER_RESULT_MAPPING.md",
-      "bytes": 11846
-    },
-    {
-      "path": "README.md",
-      "bytes": 10625
-    },
-    {
-      "path": "RELEASE_MANIFEST.md",
-      "bytes": 10841
     },
     {
       "path": "audit_identifiability_preprocess_all_mecs.py",
@@ -27,20 +19,24 @@
       "bytes": 4070
     },
     {
-      "path": "configs/phase_gap_longchain.yaml",
-      "bytes": 321
-    },
-    {
-      "path": "configs/phase_gap_longchain_rep2.yaml",
-      "bytes": 227
+      "path": "CITATION.cff",
+      "bytes": 377
     },
     {
       "path": "configs/phase_gap_longchain_rep2_systemB.yaml",
       "bytes": 294
     },
     {
+      "path": "configs/phase_gap_longchain_rep2.yaml",
+      "bytes": 227
+    },
+    {
       "path": "configs/phase_gap_longchain_systemB.yaml",
       "bytes": 388
+    },
+    {
+      "path": "configs/phase_gap_longchain.yaml",
+      "bytes": 321
     },
     {
       "path": "configs/phase_gap_scaleup.yaml",
@@ -49,14 +45,6 @@
     {
       "path": "configs/phase_gap_terminal_mild_heterogeneous.yaml",
       "bytes": 285
-    },
-    {
-      "path": "data/algorithm_benchmark/peo_dp_component_benchmark.csv",
-      "bytes": 75446
-    },
-    {
-      "path": "data/algorithm_benchmark/peo_dp_pair_support_benchmark.csv",
-      "bytes": 817018
     },
     {
       "path": "data/algorithm_benchmark_stage11/adversarial_chordal_timing/adversarial_chordal_grouped_summary.csv",
@@ -181,6 +169,14 @@
     {
       "path": "data/algorithm_benchmark_stage11/stage11c_memory_star/adversarial_chordal_summary.csv",
       "bytes": 825
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_component_benchmark.csv",
+      "bytes": 75446
+    },
+    {
+      "path": "data/algorithm_benchmark/peo_dp_pair_support_benchmark.csv",
+      "bytes": 817018
     },
     {
       "path": "data/exact_identifiability/mcmc_exact_alignment/all_chains_node_alignment.csv",
@@ -439,6 +435,22 @@
       "bytes": 1057
     },
     {
+      "path": "docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md",
+      "bytes": 6279
+    },
+    {
+      "path": "PAPER_RESULT_MAPPING.md",
+      "bytes": 11846
+    },
+    {
+      "path": "README.md",
+      "bytes": 12979
+    },
+    {
+      "path": "RELEASE_MANIFEST.md",
+      "bytes": 12272
+    },
+    {
       "path": "requirements.txt",
       "bytes": 104
     },
@@ -460,27 +472,35 @@
     },
     {
       "path": "scripts/audit_ess_node_identity.py",
-      "bytes": 4781
+      "bytes": 6250
+    },
+    {
+      "path": "scripts/audit_ess_recomputation.py",
+      "bytes": 8663
     },
     {
       "path": "scripts/audit_exact_omega.py",
       "bytes": 9706
     },
     {
-      "path": "scripts/audit_systemAB_x_distribution.py",
-      "bytes": 1712
-    },
-    {
-      "path": "scripts/audit_systemA_B_mcmc_extensions.py",
-      "bytes": 3896
+      "path": "scripts/audit_mcmc_chain_protocol.py",
+      "bytes": 8004
     },
     {
       "path": "scripts/audit_systemA_B_mcmc_extensions_corrected.py",
       "bytes": 2716
     },
     {
+      "path": "scripts/audit_systemA_B_mcmc_extensions.py",
+      "bytes": 3896
+    },
+    {
       "path": "scripts/audit_systemA_B_role_difference.py",
       "bytes": 2711
+    },
+    {
+      "path": "scripts/audit_systemAB_x_distribution.py",
+      "bytes": 1712
     },
     {
       "path": "scripts/audit_uav_scaleup_topology_diversity.py",
@@ -520,7 +540,7 @@
     },
     {
       "path": "scripts/recompute_ess_from_traces.py",
-      "bytes": 7077
+      "bytes": 7118
     },
     {
       "path": "scripts/replay_split_merge.py",
@@ -547,10 +567,6 @@
       "bytes": 8670
     },
     {
-      "path": "stage11_baseline_bundle/README_stage11_baselines.md",
-      "bytes": 3413
-    },
-    {
       "path": "stage11_baseline_bundle/audit_chandran_cliquetree_stage12.py",
       "bytes": 3234
     },
@@ -571,16 +587,12 @@
       "bytes": 21893
     },
     {
-      "path": "stage11_baseline_bundle/chandran_peo.py",
-      "bytes": 6060
-    },
-    {
       "path": "stage11_baseline_bundle/chandran_peo_cliquetree.py",
       "bytes": 7024
     },
     {
-      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/README.md",
-      "bytes": 935
+      "path": "stage11_baseline_bundle/chandran_peo.py",
+      "bytes": 6060
     },
     {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/aggregate.csv",
@@ -615,6 +627,10 @@
       "bytes": 36222
     },
     {
+      "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/README.md",
+      "bytes": 935
+    },
+    {
       "path": "stage11_baseline_bundle/data/algorithm_benchmark_stage13/three_way_fixed_n8_n12_20261127/run_summary.csv",
       "bytes": 14362
     },
@@ -625,6 +641,10 @@
     {
       "path": "stage11_baseline_bundle/merge_chandran_cross_size.py",
       "bytes": 4301
+    },
+    {
+      "path": "stage11_baseline_bundle/README_stage11_baselines.md",
+      "bytes": 3413
     },
     {
       "path": "stage11_baseline_bundle/run_stage12_dp_oracle_support_audit.py",
@@ -712,7 +732,7 @@
     },
     {
       "path": "uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py",
-      "bytes": 4643
+      "bytes": 5024
     },
     {
       "path": "uavrec/experiments/phase_gap/verify_chain_property.py",
@@ -1320,5 +1340,10 @@
     "stage11_baseline_bundle/data/algorithm_benchmark_stage12/dp_oracle_support_audit~/pair_supports.csv",
     "stage11_baseline_bundle/data/algorithm_benchmark_stage12/random_ktree_n14/random_ktree_chandran_pair_checks.csv"
   ],
-  "missing_expected_paths": []
+  "missing_expected_paths": [],
+  "release_notes": [
+    "The V29 MCMC/ESS audit report and all three read-only audit scripts are included in direct_include.",
+    "Raw MCMC traces are excluded from the source snapshot. The companion dataset V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0; 5,366,467 bytes; SHA256 cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31) has passed independent extraction and all 185 per-file checksum checks. A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published.",
+    "The separate required GitHub Release asset identifiability-stage12-audit-results-52exact-16incomplete.zip is 137,961 bytes (16 ZIP entries); SHA256 verified from the approved Library copy: 7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8. This ZIP is distinct from the V29 MCMC/ESS Zenodo companion dataset. It may be uploaded while the repository is Private; verify the upload copy checksum and post-upload download integrity."
+  ]
 }
