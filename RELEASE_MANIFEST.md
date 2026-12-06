@@ -165,7 +165,7 @@ correctness audit or its two successful four-million-cap reruns.
 
 The separate archive `identifiability-stage12-audit-results-52exact-16incomplete.zip`
 is the required Stage 12 correctness-audit Release asset. It is distinct from
-the V29 MCMC/ESS companion dataset archived on Zenodo.
+the MCMC/ESS companion dataset archived on Zenodo.
 
 - File size: 137,961 bytes
 - SHA-256: `7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8`
@@ -243,10 +243,10 @@ reproduced from `data/phase_gap/splitmerge_topology_paired_90.csv` by
 percentile-bootstrap resamples (seed 20261127), exact two-sided sign tests,
 and Holm adjustment across the three branching conditions.
 
-### 5.2.1 V29 MCMC/ESS reproducibility audit
+### 5.2.1 MCMC/ESS reproducibility audit
 
-The V29 MCMC/ESS audit report is distributed at
-`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`.
+The MCMC/ESS reproducibility audit report is distributed at
+`docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md`.
 The read-only verification entry points are:
 
 - `scripts/audit_ess_node_identity.py`
@@ -260,7 +260,7 @@ These report and script files are part of the direct reproducibility release,
 not disposable development logs. The raw MCMC trace inputs are maintained as
 a separate companion dataset, not as part of the ordinary source snapshot.
 
-The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains
+The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` (the filename of the preserved audit package) contains
 180 NPZ trace files (90 per chain) and two `nodes.parquet` files. Its size
 is 5,366,467 bytes and its SHA-256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
@@ -320,7 +320,7 @@ The repository and its formal release should include:
 - the result tables needed to reproduce the manuscript;
 - selected detailed validation records where they are needed to verify
   correctness claims;
-- the V29 MCMC/ESS audit report and its read-only verification scripts.
+- the MCMC/ESS audit report and its read-only verification scripts.
 
 Large raw data, MCMC traces, and duplicate representations may be distributed
 through a separate archive or release asset.
