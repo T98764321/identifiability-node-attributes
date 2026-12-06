@@ -7,7 +7,7 @@
 **Repository audit branch:** `research-audit-fixes-2026-12-04`  
 **Code revision used for the final protocol/R-hat audit:** `2f5fc0cf6c4bb55d9fab7069ff593ecdd40178dc`
 
-This record documents the completed, read-only checks of the MCMC/ESS evidence associated with manuscript V29. It records observed results and their scope; it does not claim more than the tests establish.
+This report records the completed read-only checks of the MCMC/ESS evidence associated with manuscript V29.
 
 ## Results
 
@@ -103,10 +103,7 @@ change the audited inputs or manuscript baseline.
 
 - These are empirical reproducibility checks of the recorded n=4 comparison and the archived two-chain trace data. They do not establish finite-run convergence for all MECs, all graph sizes, or all parameter settings.
 - The R-hat results concern the monitored partition trace only; they do not certify full-MEC convergence.
-- The audit did not modify manuscript V29, raw experimental data, or the main branch.
-- The manuscript source is identified here by its filename and SHA-256; this repository audit record does not itself archive or replace the manuscript source/PDF.
-- This record concerns only the identifiability paper and its MCMC/ESS evidence. It does not include the separate weighted monophonic-convex optimization paper.
 
 ## Conclusion
 
-All four listed MCMC/ESS checks passed in the audited configurations, including exact agreement between recomputed and manuscript-reported V29 R-hat summaries. The limitations above remain part of the result and should accompany any interpretation of the diagnostics.
+All four MCMC/ESS checks passed in the audited configurations, including exact agreement between recomputed and manuscript-reported V29 R-hat summaries.
