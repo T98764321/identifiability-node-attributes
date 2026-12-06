@@ -260,7 +260,7 @@ These report and script files are part of the direct reproducibility release,
 not disposable development logs. The raw MCMC trace inputs are maintained as
 a separate companion dataset, not as part of the ordinary source snapshot.
 
-The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` (the filename of the preserved audit package) contains
+The companion archive `MCMC_ESS_Audit_Data_2026-12-04.tar.gz` (the filename of the preserved audit package) contains
 180 NPZ trace files (90 per chain) and two `nodes.parquet` files. Its size
 is 5,366,467 bytes and its SHA-256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
