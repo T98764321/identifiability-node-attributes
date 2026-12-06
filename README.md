@@ -235,7 +235,7 @@ The two-chain MCMC analyses use 90 trace files per chain. The raw
 `.npz` files are distributed separately from the ordinary GitHub source
 snapshot in the companion MCMC/ESS dataset:
 
-- Archive: `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
+- Archive: `MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
 - Contents: 180 `.npz` trace files and 2 `nodes.parquet` files
 - Archive size: 5,366,467 bytes
 - SHA-256: `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`
