@@ -143,10 +143,8 @@ and the successful reruns.
 
 The four PEO counts for the successful reruns were 3,518,281 and 3,942,793
 for seed `20261201` (original and clique-tree generators, respectively),
-and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16
-instances are incomplete and must not be described as successful support
-validations. The detailed Stage 12 files are distributed as a companion
-archive, with SHA256 checksums, rather than as ordinary GitHub-tracked files.
+and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16 instances are retained as incomplete cases. The detailed
+Stage 12 files are distributed as a companion archive with SHA-256 checksums.
 The companion archive is named
 `identifiability-stage12-audit-results-52exact-16incomplete.zip`. It contains
 the merged instance summary, pair-support records, DP-oracle statistics,
@@ -167,18 +165,14 @@ correctness audit or its two successful four-million-cap reruns.
 
 The separate archive `identifiability-stage12-audit-results-52exact-16incomplete.zip`
 is the required Stage 12 correctness-audit Release asset. It is distinct from
-the V29 MCMC/ESS companion dataset archived on Zenodo.
+the MCMC/ESS companion dataset archived on Zenodo.
 
 - File size: 137,961 bytes
 - SHA-256: `7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8`
 - ZIP integrity: verified; 16 entries
 
 The checksum above was computed from the approved Library copy of the ZIP.
-Before uploading, verify that the local upload copy has this exact SHA-256.
-The asset may be uploaded to a GitHub Release while the repository remains
-Private; it will remain inaccessible to the public until repository visibility
-is changed. After upload, verify the Release asset listing and download
-integrity. Do not substitute the V29 Zenodo archive for this ZIP.
+The asset is intended for the GitHub Release.
 
 ### 4.6 UAV scale-up benchmarks
 
@@ -234,12 +228,12 @@ Relevant post-processing scripts:
 - `scripts/replay_split_merge.py`
 - `scripts/test_split_merge_paired.py`
 
-MCMC traces are large generated artifacts and are excluded from the ordinary
-GitHub snapshot. The ESS post-processing script expects 90 `.npz` files per
-chain under `data/phase_gap/ess_audit_chain1/traces/` and
+MCMC traces are excluded from the ordinary GitHub snapshot. The ESS
+post-processing script expects 90 `.npz` files per chain under
+`data/phase_gap/ess_audit_chain1/traces/` and
 `data/phase_gap/ess_audit_chain2/traces/`, each with 50,000 samples and
-10,000 burn-in iterations. These files must be supplied separately or regenerated from the documented
-sweep configurations.
+10,000 burn-in iterations. Supply these files separately or regenerate them
+from the documented sweep configurations.
 The ESS script does not compute split-\(\widehat R\); the paper's
 rank-normalized and folded split-\(\widehat R\) diagnostics are a
 separate analysis. The paper's topology-paired split-minus-merge table is
@@ -249,10 +243,10 @@ reproduced from `data/phase_gap/splitmerge_topology_paired_90.csv` by
 percentile-bootstrap resamples (seed 20261127), exact two-sided sign tests,
 and Holm adjustment across the three branching conditions.
 
-### 5.2.1 V29 MCMC/ESS reproducibility audit
+### 5.2.1 MCMC/ESS reproducibility audit
 
-The V29 MCMC/ESS audit report is distributed at
-`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`.
+The MCMC/ESS reproducibility audit report is distributed at
+`docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md`.
 The read-only verification entry points are:
 
 - `scripts/audit_ess_node_identity.py`
@@ -266,13 +260,14 @@ These report and script files are part of the direct reproducibility release,
 not disposable development logs. The raw MCMC trace inputs are maintained as
 a separate companion dataset, not as part of the ordinary source snapshot.
 
-The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 NPZ trace files (90 per chain)
-and two `nodes.parquet` files. Its size is 5366467 bytes and its
-SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
+The companion archive `MCMC_ESS_Audit_Data_2026-12-04.tar.gz` (the filename of the preserved audit package) contains
+180 NPZ trace files (90 per chain) and two `nodes.parquet` files. Its size
+is 5,366,467 bytes and its SHA-256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
-A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. The dataset has not yet been published, and no public download URL is available.
-The dataset is not part of the ordinary GitHub source snapshot. Until publication, the traces can be regenerated from the
-documented sweep configurations.
+The Zenodo draft has reserved DOI `10.5281/zenodo.24822477`; the dataset
+has not been published and no public download URL is available. The archive
+is separate from the ordinary GitHub source snapshot. Until publication,
+the traces can be regenerated from the documented sweep configurations.
 
 ### 5.3 Expanded 40-topology exact analysis
 
@@ -325,7 +320,7 @@ The repository and its formal release should include:
 - the result tables needed to reproduce the manuscript;
 - selected detailed validation records where they are needed to verify
   correctness claims;
-- the V29 MCMC/ESS audit report and its read-only verification scripts.
+- the MCMC/ESS audit report and its read-only verification scripts.
 
 Large raw data, MCMC traces, and duplicate representations may be distributed
 through a separate archive or release asset.
@@ -335,15 +330,10 @@ or a documented command for regenerating it.
 
 ## 7. Exclusions
 
-The repository is dedicated to the paper above.
-
-Code and data belonging to the separate weighted monophonic-convex
-optimization paper are excluded, including the clique-tree convex-DP
-experiments and their associated outputs.
-
+The repository contains materials associated with this paper.
 Development backups, obsolete benchmark versions, temporary smoke tests,
-and intermediate outputs are not part of the public release unless they
-are required to reproduce a reported result.
+and intermediate outputs are excluded unless they are required to reproduce
+a reported result.
 
 ## 8. Reproducibility
 

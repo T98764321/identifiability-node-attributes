@@ -1,13 +1,12 @@
-# MCMC and ESS Reproducibility Audit — V29
+# MCMC and ESS Reproducibility Audit
 
 **Audit date:** 2026-12-04  
 **Manuscript:** *Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence*  
-**Manuscript baseline:** `Identifiability_Node_Attributes_Unlabeled_Functional_PartitionsV29.tex`  
 **Manuscript SHA-256:** `a7e23c3ab38f9be4c5e9dccce78c77db9c5ae27c8172437fedfca8bcc87b32c7`  
 **Repository audit branch:** `research-audit-fixes-2026-12-04`  
 **Code revision used for the final protocol/R-hat audit:** `2f5fc0cf6c4bb55d9fab7069ff593ecdd40178dc`
 
-This record documents the completed, read-only checks of the MCMC/ESS evidence associated with manuscript V29. It records observed results and their scope; it does not claim more than the tests establish.
+This report records the completed read-only checks of the MCMC/ESS evidence associated with the audited manuscript baseline.
 
 ## Results
 
@@ -50,7 +49,7 @@ The independent recomputation audit checked:
 
 The ESS implementation uses FFT autocorrelation and Geyer's initial-positive-sequence pair truncation with a monotone sequence; constant traces are marked as undefined rather than assigned an ordinary ESS. Non-finite traces are rejected, and ESS values are bounded to the trace length. The audit also accounts for the `ips_no_positive_pairs` invalid-status category; its observed count in this data set was zero.
 
-### 4. Paired-chain protocol and V29 rank-normalized split-R-hat summaries — PASS
+### 4. Paired-chain protocol and rank-normalized split-R-hat summaries — PASS
 
 The final protocol audit checked 180 trace files and confirmed:
 
@@ -59,7 +58,7 @@ The final protocol audit checked 180 trace files and confirmed:
 - Burn-in: 10,000.
 - Retained draws: 50,000 per trace.
 - Paired topology metadata and run settings matched.
-- Recomputed rank-normalized/folded split-R-hat summaries matched every reported V29 summary.
+- Recomputed rank-normalized/folded split-R-hat summaries matched every reported manuscript summary.
 
 | Branching | Median max R-hat | P90 max R-hat | Maximum | Count above 1.01 |
 |---:|---:|---:|---:|---:|
@@ -103,10 +102,7 @@ change the audited inputs or manuscript baseline.
 
 - These are empirical reproducibility checks of the recorded n=4 comparison and the archived two-chain trace data. They do not establish finite-run convergence for all MECs, all graph sizes, or all parameter settings.
 - The R-hat results concern the monitored partition trace only; they do not certify full-MEC convergence.
-- The audit did not modify manuscript V29, raw experimental data, or the main branch.
-- The manuscript source is identified here by its filename and SHA-256; this repository audit record does not itself archive or replace the manuscript source/PDF.
-- This record concerns only the identifiability paper and its MCMC/ESS evidence. It does not include the separate weighted monophonic-convex optimization paper.
 
 ## Conclusion
 
-All four listed MCMC/ESS checks passed in the audited configurations, including exact agreement between recomputed and manuscript-reported V29 R-hat summaries. The limitations above remain part of the result and should accompany any interpretation of the diagnostics.
+All four MCMC/ESS checks passed in the audited configurations, including exact agreement between recomputed and manuscript-reported R-hat summaries.

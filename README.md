@@ -148,7 +148,7 @@ The resulting summaries are stored under:
 data/phase_gap/ess_recomputed/
 ```
 
-**Note:** This script computes ESS statistics. It does not calculate the split-\hat{R} statistics reported in the paper.
+The separate split-\hat{R} diagnostics and archived trace data are described in Section 7.
 
 ### 3.9 Topology-paired split-merge inference
 
@@ -160,24 +160,21 @@ python scripts/test_split_merge_paired.py
 
 The script uses 200,000 percentile-bootstrap resamples with seed `20261127`, exact two-sided sign tests, and Holm adjustment across the three branching conditions. It writes `data/phase_gap/splitmerge_paired_significance.csv`.
 
-### 3.10 V29 MCMC/ESS reproducibility audit
+### 3.10 MCMC/ESS reproducibility audit
 
-The V29 MCMC/ESS audit record is available at
-[`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`](docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md).
+The MCMC/ESS reproducibility audit report is available at
+[`docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md`](docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md).
 It records the n=4 exact-uniformity check, node-identity and trace-algebra
-checks, independent ESS recomputation, and the paired-chain/R-hat audit,
-including the scope limitations of each result.
+checks, independent ESS recomputation, and paired-chain/R-hat verification.
 
-The production-sampler n=4 check can be run from the repository root:
+Run the production-sampler n=4 check from the repository root:
 
 ```bash
 python uavrec/experiments/phase_gap/test_mcmc_uniform_n4.py
 ```
 
-The archived-trace audits require the corresponding local trace data and
-node Parquet files; those raw MCMC traces are not part of the ordinary
-GitHub snapshot. With those inputs available under `data/phase_gap/`,
-run from the repository root:
+The three archived-trace audits are read-only and require the trace and
+node-Parquet inputs described in Section 7:
 
 ```bash
 python scripts/audit_ess_node_identity.py
@@ -185,15 +182,8 @@ python scripts/audit_ess_recomputation.py
 python scripts/audit_mcmc_chain_protocol.py
 ```
 
-These commands are read-only audits. The ESS recomputation and chain-protocol
-checks require the two 90-file trace sets described in Section 7. The
-node-identity audit requires the archived per-chain node Parquet files and
-the recomputed ESS node table. The audit report records the exact input
-counts and the results checked against manuscript V29.
-
-The GitHub Actions workflow runs syntax compilation and the n=4
-production-sampler check only. It does not run the archived-trace audits or
-claim to establish convergence for arbitrary graph sizes.
+GitHub Actions runs syntax compilation and the n=4 production-sampler
+check; the archived-trace audits are run separately.
 
 ## 4. Experimental Configurations
 
@@ -241,51 +231,47 @@ Where a dedicated reproduction script is not available for a reported statistic,
 
 ## 7. MCMC Diagnostics
 
-The MCMC experiments use multiple chains and topology configurations.
+The two-chain MCMC analyses use 90 trace files per chain. The raw
+`.npz` files are distributed separately from the ordinary GitHub source
+snapshot in the companion MCMC/ESS dataset:
 
-The ESS recomputation and paired-chain audit use 90 trace files for each of two independent chains. The raw `.npz` files are excluded from the ordinary GitHub source release and are supplied in a separately prepared companion dataset:
-
-- Archive: `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
+- Archive: `MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
 - Contents: 180 `.npz` trace files and 2 `nodes.parquet` files
 - Archive size: 5,366,467 bytes
-- SHA256: `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`
+- SHA-256: `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`
 - License: CC BY 4.0
 
-The archive has passed independent extraction, integrity, and per-file checksum checks (185 entries). A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. The dataset has not yet been published, and no public download URL is available. Until publication, the traces can also be regenerated using the documented MCMC sweep configurations.
+The archive passed independent extraction, integrity, and per-file checksum
+checks (185 entries). The Zenodo draft has reserved DOI
+`10.5281/zenodo.24822477`; it has not been published, so no public download
+URL is available. Until publication, the traces can be regenerated using
+the documented MCMC sweep configurations.
 
-The expected repository paths after extraction are:
+After extraction, place the files at:
 
 ```text
 data/phase_gap/ess_audit_chain1/traces/
 data/phase_gap/ess_audit_chain2/traces/
 ```
 
-After placing the traces at those paths, ESS summaries can be recomputed using:
+Then recompute ESS summaries with:
 
 ```bash
 python scripts/recompute_ess_from_traces.py
 ```
 
-The partition-level split-\hat{R} values reported in the paper were calculated using rank-normalized and folded split-\hat{R} diagnostics.
-
-The ESS recalculation script should not be interpreted as an implementation of the split-\hat{R} calculation. The raw traces used for the split-\hat{R} diagnostics are not included in the ordinary GitHub snapshot, but are included in the V29 companion dataset described above. Its DOI has been reserved and will be formally registered when the Zenodo upload is published. Once the dataset is published, the underlying traces can be used to independently recompute the reported diagnostics.
+This script computes ESS, not split-`\widehat R`. The paper's
+partition-level split-`\widehat R` values use rank-normalized and folded
+split-`\widehat R` diagnostics, which can be independently recomputed
+from the same archived traces using the audit procedure in Section 3.10.
 
 ## 8. Release and Archival Policy
 
-The release file selection is documented in:
+The release file selection is documented in `release_whitelist.json`
+and `RELEASE_MANIFEST.md`. The manifest identifies the Stage 12
+correctness-audit ZIP as a separate GitHub Release asset and the
+MCMC/ESS traces as a Zenodo companion dataset. Their contents, checksums,
+and archival status are recorded in the manifest.
 
-- `release_whitelist.json`
-- `RELEASE_MANIFEST.md`
-
-These files distinguish materials included directly in the release from files designated for separate archival handling.
-
-Some large intermediate datasets are not required for the ordinary reproduction workflow. Their archival status is specified by the release manifest. In particular, the Stage 12 correctness-audit bundle, `identifiability-stage12-audit-results-52exact-16incomplete.zip`, is a separate required GitHub Release asset (not the V29 MCMC/ESS Zenodo dataset). Its verified Library-copy SHA256 is `7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8` (137,961 bytes; 16 ZIP entries). It can be uploaded while the repository is Private; the asset remains inaccessible to the public until the repository is made Public. Verify the upload copy against this SHA256 and verify the asset download after upload. The V29 MCMC companion dataset (`V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`) has been independently extracted and checksum-verified. Its DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. Its archive size is 5,366,467 bytes and its SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is not part of the ordinary GitHub source snapshot.
-
-The repository preserves selected experimental outputs so that readers can inspect the reported results without rerunning every computational experiment.
-
-## 9. Scope
-
-This repository accompanies the paper:
-
-*Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence*
-
+The repository preserves selected experimental outputs so readers can
+inspect the reported results without rerunning every experiment.
