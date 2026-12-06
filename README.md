@@ -148,7 +148,7 @@ The resulting summaries are stored under:
 data/phase_gap/ess_recomputed/
 ```
 
-The separate split-\\hat{R} diagnostics and archived trace data are described in Section 7.
+The separate split-\hat{R} diagnostics and archived trace data are described in Section 7.
 
 ### 3.9 Topology-paired split-merge inference
 
@@ -160,10 +160,10 @@ python scripts/test_split_merge_paired.py
 
 The script uses 200,000 percentile-bootstrap resamples with seed `20261127`, exact two-sided sign tests, and Holm adjustment across the three branching conditions. It writes `data/phase_gap/splitmerge_paired_significance.csv`.
 
-### 3.10 V29 MCMC/ESS reproducibility audit
+### 3.10 MCMC/ESS reproducibility audit
 
-The V29 MCMC/ESS audit report is available at
-[`docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md`](docs/audits/MCMC_ESS_Reproducibility_Audit_V29_2026-12-04.md).
+The MCMC/ESS reproducibility audit report is available at
+[`docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md`](docs/audits/MCMC_ESS_Reproducibility_Audit_2026-12-04.md).
 It records the n=4 exact-uniformity check, node-identity and trace-algebra
 checks, independent ESS recomputation, and paired-chain/R-hat verification.
 
@@ -233,7 +233,7 @@ Where a dedicated reproduction script is not available for a reported statistic,
 
 The two-chain MCMC analyses use 90 trace files per chain. The raw
 `.npz` files are distributed separately from the ordinary GitHub source
-snapshot in the V29 companion dataset:
+snapshot in the companion MCMC/ESS dataset:
 
 - Archive: `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz`
 - Contents: 180 `.npz` trace files and 2 `nodes.parquet` files
@@ -269,7 +269,7 @@ from the same archived traces using the audit procedure in Section 3.10.
 
 The release file selection is documented in `release_whitelist.json`
 and `RELEASE_MANIFEST.md`. The manifest identifies the Stage 12
-correctness-audit ZIP as a separate GitHub Release asset and the V29
+correctness-audit ZIP as a separate GitHub Release asset and the
 MCMC/ESS traces as a Zenodo companion dataset. Their contents, checksums,
 and archival status are recorded in the manifest.
 
