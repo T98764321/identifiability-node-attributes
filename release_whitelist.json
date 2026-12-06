@@ -1343,7 +1343,7 @@
   "missing_expected_paths": [],
   "release_notes": [
     "The MCMC/ESS audit report and all three read-only audit scripts are included in direct_include.",
-    "Raw MCMC traces are excluded from the source snapshot. The companion dataset V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0; 5,366,467 bytes; SHA256 cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31) has passed independent extraction and all 185 per-file checksum checks. A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published.",
+    "Raw MCMC traces are excluded from the source snapshot. The companion dataset MCMC_ESS_Audit_Data_2026-12-04.tar.gz (180 NPZ traces, 2 Parquet files; CC BY 4.0; 5,366,467 bytes; SHA256 cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31) has passed independent extraction and all 185 per-file checksum checks. A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published.",
     "The separate required GitHub Release asset identifiability-stage12-audit-results-52exact-16incomplete.zip is 137,961 bytes (16 ZIP entries); SHA256 verified from the approved Library copy: 7673e7dacd46e5cfc338376c9d0445c2da53845820bd3414324cdd75204400b8. This ZIP is distinct from the MCMC/ESS Zenodo companion dataset. It may be uploaded while the repository is Private; verify the upload copy checksum and post-upload download integrity."
   ]
 }
