@@ -143,8 +143,8 @@ and the successful reruns.
 
 The four PEO counts for the successful reruns were 3,518,281 and 3,942,793
 for seed `20261201` (original and clique-tree generators, respectively),
-and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16 instances are retained as incomplete cases. The detailed Stage 12 files are distributed as a companion
-archive, with SHA256 checksums, rather than as ordinary GitHub-tracked files.
+and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16 instances are retained as incomplete cases. The detailed
+Stage 12 files are distributed as a companion archive with SHA-256 checksums.
 The companion archive is named
 `identifiability-stage12-audit-results-52exact-16incomplete.zip`. It contains
 the merged instance summary, pair-support records, DP-oracle statistics,
@@ -172,8 +172,7 @@ the V29 MCMC/ESS companion dataset archived on Zenodo.
 - ZIP integrity: verified; 16 entries
 
 The checksum above was computed from the approved Library copy of the ZIP.
-The asset is distinct from the V29 Zenodo archive and is intended for the
-GitHub Release.
+The asset is intended for the GitHub Release.
 
 ### 4.6 UAV scale-up benchmarks
 
@@ -229,12 +228,12 @@ Relevant post-processing scripts:
 - `scripts/replay_split_merge.py`
 - `scripts/test_split_merge_paired.py`
 
-MCMC traces are large generated artifacts and are excluded from the ordinary
-GitHub snapshot. The ESS post-processing script expects 90 `.npz` files per
-chain under `data/phase_gap/ess_audit_chain1/traces/` and
+MCMC traces are excluded from the ordinary GitHub snapshot. The ESS
+post-processing script expects 90 `.npz` files per chain under
+`data/phase_gap/ess_audit_chain1/traces/` and
 `data/phase_gap/ess_audit_chain2/traces/`, each with 50,000 samples and
-10,000 burn-in iterations. These files must be supplied separately or regenerated from the documented
-sweep configurations.
+10,000 burn-in iterations. Supply these files separately or regenerate them
+from the documented sweep configurations.
 The ESS script does not compute split-\(\widehat R\); the paper's
 rank-normalized and folded split-\(\widehat R\) diagnostics are a
 separate analysis. The paper's topology-paired split-minus-merge table is
@@ -261,9 +260,9 @@ These report and script files are part of the direct reproducibility release,
 not disposable development logs. The raw MCMC trace inputs are maintained as
 a separate companion dataset, not as part of the ordinary source snapshot.
 
-The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 NPZ trace files (90 per chain)
-and two `nodes.parquet` files. Its size is 5366467 bytes and its
-SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
+The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains
+180 NPZ trace files (90 per chain) and two `nodes.parquet` files. Its size
+is 5,366,467 bytes and its SHA-256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
 The Zenodo draft has reserved DOI `10.5281/zenodo.24822477`; the dataset
 has not been published and no public download URL is available. The archive
