@@ -143,9 +143,7 @@ and the successful reruns.
 
 The four PEO counts for the successful reruns were 3,518,281 and 3,942,793
 for seed `20261201` (original and clique-tree generators, respectively),
-and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16
-instances are incomplete and must not be described as successful support
-validations. The detailed Stage 12 files are distributed as a companion
+and 2,327,819 and 2,249,269 for seed `20261202`. The remaining 16 instances are retained as incomplete cases. The detailed Stage 12 files are distributed as a companion
 archive, with SHA256 checksums, rather than as ordinary GitHub-tracked files.
 The companion archive is named
 `identifiability-stage12-audit-results-52exact-16incomplete.zip`. It contains
@@ -174,11 +172,8 @@ the V29 MCMC/ESS companion dataset archived on Zenodo.
 - ZIP integrity: verified; 16 entries
 
 The checksum above was computed from the approved Library copy of the ZIP.
-Before uploading, verify that the local upload copy has this exact SHA-256.
-The asset may be uploaded to a GitHub Release while the repository remains
-Private; it will remain inaccessible to the public until repository visibility
-is changed. After upload, verify the Release asset listing and download
-integrity. Do not substitute the V29 Zenodo archive for this ZIP.
+The asset is distinct from the V29 Zenodo archive and is intended for the
+GitHub Release.
 
 ### 4.6 UAV scale-up benchmarks
 
@@ -270,9 +265,10 @@ The companion archive `V29_MCMC_ESS_Audit_Data_2026-12-04.tar.gz` contains 180 N
 and two `nodes.parquet` files. Its size is 5366467 bytes and its
 SHA256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
-A DOI has been reserved (10.5281/zenodo.24822477) and will be formally registered when the Zenodo upload is published. The dataset has not yet been published, and no public download URL is available.
-The dataset is not part of the ordinary GitHub source snapshot. Until publication, the traces can be regenerated from the
-documented sweep configurations.
+The Zenodo draft has reserved DOI `10.5281/zenodo.24822477`; the dataset
+has not been published and no public download URL is available. The archive
+is separate from the ordinary GitHub source snapshot. Until publication,
+the traces can be regenerated from the documented sweep configurations.
 
 ### 5.3 Expanded 40-topology exact analysis
 
@@ -335,15 +331,10 @@ or a documented command for regenerating it.
 
 ## 7. Exclusions
 
-The repository is dedicated to the paper above.
-
-Code and data belonging to the separate weighted monophonic-convex
-optimization paper are excluded, including the clique-tree convex-DP
-experiments and their associated outputs.
-
+The repository contains materials associated with this paper.
 Development backups, obsolete benchmark versions, temporary smoke tests,
-and intermediate outputs are not part of the public release unless they
-are required to reproduce a reported result.
+and intermediate outputs are excluded unless they are required to reproduce
+a reported result.
 
 ## 8. Reproducibility
 
