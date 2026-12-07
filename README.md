@@ -1,6 +1,6 @@
 # Identifiability of Node Attributes and Unlabeled Functional Partitions
 
-This repository accompanies the paper *Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence*. It contains the implementation, experiment scripts, configurations, and selected experimental results used in the paper.
+This repository accompanies the preprint *Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence* (Zenodo DOI: [10.5281/zenodo.24931443](https://doi.org/10.5281/zenodo.24931443)). It contains the implementation, experiment scripts, configurations, and selected experimental results used in the paper.
 
 The repository is intended to support verification of the theoretical results and reproduction of the computational experiments reported in the paper.
 
@@ -242,10 +242,11 @@ snapshot in the companion MCMC/ESS dataset:
 - License: CC BY 4.0
 
 The archive passed independent extraction, integrity, and per-file checksum
-checks (185 entries). The Zenodo draft has reserved DOI
-`10.5281/zenodo.24822477`; it has not been published, so no public download
-URL is available. Until publication, the traces can be regenerated using
-the documented MCMC sweep configurations.
+checks (185 entries). The companion dataset has a separately reserved Zenodo DOI
+`10.5281/zenodo.24822477`; it remains a draft and has not been published,
+so no public download URL is available yet. This dataset DOI is distinct from
+the preprint DOI `10.5281/zenodo.24931443`. Until dataset publication, the
+traces can be regenerated using the documented MCMC sweep configurations.
 
 After extraction, place the files at:
 
