@@ -6,3 +6,13 @@ authors:
     given-names: Tian
 type: software
 repository-code: "https://github.com/T98764321/identifiability-node-attributes"
+
+preferred-citation:
+  type: article
+  title: "Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence"
+  authors:
+    - family-names: Zhang
+      given-names: Tian
+  year: 2026
+  publisher: Zenodo
+  doi: "10.5281/zenodo.24931443"
