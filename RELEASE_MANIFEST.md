@@ -265,12 +265,12 @@ The companion archive `MCMC_ESS_Audit_Data_2026-12-04.tar.gz` (the filename of t
 180 NPZ trace files (90 per chain) and two `nodes.parquet` files. Its size
 is 5,366,467 bytes and its SHA-256 is `cb982d504f082a173f2f1ca7b1aea665c2a91380fe4905da5ffad5bea5eb6e31`. It is licensed under CC BY 4.0. The archive
 has passed independent extraction, integrity, and per-file checksum checks (185 checksum entries).
-The companion dataset has a separately reserved Zenodo DOI
-`10.5281/zenodo.24822477`; it remains a draft and has not been published,
-so no public download URL is available yet. This dataset DOI is distinct from
-the preprint DOI `10.5281/zenodo.24931443`. The archive is separate from the
-ordinary GitHub source snapshot. Until dataset publication, the traces can
-be regenerated from the documented sweep configurations.
+The companion dataset is published on Zenodo at
+[https://zenodo.org/records/24822477](https://zenodo.org/records/24822477)
+(DOI: [10.5281/zenodo.24822477](https://doi.org/10.5281/zenodo.24822477)).
+This dataset DOI is distinct from the preprint DOI
+[10.5281/zenodo.24931443](https://doi.org/10.5281/zenodo.24931443).
+The archive is separate from the ordinary GitHub source snapshot.
 
 ### 5.3 Expanded 40-topology exact analysis
 
