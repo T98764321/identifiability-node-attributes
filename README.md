@@ -242,11 +242,12 @@ snapshot in the companion MCMC/ESS dataset:
 - License: CC BY 4.0
 
 The archive passed independent extraction, integrity, and per-file checksum
-checks (185 entries). The companion dataset has a separately reserved Zenodo DOI
-`10.5281/zenodo.24822477`; it remains a draft and has not been published,
-so no public download URL is available yet. This dataset DOI is distinct from
-the preprint DOI `10.5281/zenodo.24931443`. Until dataset publication, the
-traces can be regenerated using the documented MCMC sweep configurations.
+checks (185 entries). The companion dataset is published on Zenodo:
+[10.5281/zenodo.24822477](https://doi.org/10.5281/zenodo.24822477).
+The public record is available at
+[https://zenodo.org/records/24822477](https://zenodo.org/records/24822477).
+This dataset DOI is distinct from the preprint DOI
+[10.5281/zenodo.24931443](https://doi.org/10.5281/zenodo.24931443).
 
 After extraction, place the files at:
 
