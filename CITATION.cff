@@ -6,6 +6,9 @@ authors:
     given-names: Tian
 type: software
 repository-code: "https://github.com/T98764321/identifiability-node-attributes"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2612.08179"
 
 preferred-citation:
   type: article
