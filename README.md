@@ -216,7 +216,7 @@ The repository retains summary outputs that support the tables and findings repo
 - MCMC partition-gap summaries.
 - ESS summaries and split-merge analyses.
 
-Not every intermediate output needs to be regenerated to inspect the reported results. The included summaries provide the principal reference results used in the paper.
+The included summaries provide the principal reference results used in the paper.
 
 ## 6. Mapping Paper Tables to Code and Data
 
