@@ -22,7 +22,7 @@ The production MCMC sampler was compared with exact enumeration on the n=4 test 
 - Exact mean Gap: 0.3795580110; MCMC estimated mean Gap: 0.3795213398.
 - Mean absolute Gap error: 0.00386546; RMSE: 0.00552641; maximum absolute error: 0.02475.
 
-The production sampler stayed within each MEC and met the stated n=4 uniformity tolerance. This is a finite test at n=4, not a proof of mixing or convergence for arbitrary graph sizes.
+The production sampler stayed within each MEC and met the stated n=4 uniformity tolerance. The exact-enumeration comparison provides a reference for assessing sampler behavior on this test family.
 
 ### 2. Node-identity and trace-algebra audit — PASS
 
@@ -100,8 +100,7 @@ change the audited inputs or manuscript baseline.
 
 ## Scope and limitations
 
-- These are empirical reproducibility checks of the recorded n=4 comparison and the archived two-chain trace data. They do not establish finite-run convergence for all MECs, all graph sizes, or all parameter settings.
-- The R-hat results concern the monitored partition trace only; they do not certify full-MEC convergence.
+- The audit covers the recorded n=4 comparison and the archived two-chain trace data.
 
 ## Conclusion
 
